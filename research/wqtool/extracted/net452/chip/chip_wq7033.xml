@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<IotOemConfigXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <chip Name="WQ7033">
+    <PinConfig>
+      <PinList Location="LEFT" Count="9">
+        <Pins>
+          <Pin Name="SPK_RP" Type="NONEGPIO" Index="1"  />
+          <Pin Name="SPK_RN" Type="NONEGPIO" Index="2" />
+          <Pin Name="VDD12_SPK" Type="NONEGPIO" Index="3" />
+          <Pin Name="SPK_LN" Type="NONEGPIO" Index="4" />
+          <Pin Name="SPK_LP" Type="NONEGPIO" Index="5" />
+          <Pin Name="RF_LNA" Type="NONEGPIO" Index="6"  />
+          <Pin Name="RF_PA" Type="NONEGPIO" Index="7" />
+          <Pin Name="VDD12_PA" Type="NONEGPIO" Index="8" />
+          <Pin Name="GND_PA" Type="NONEGPIO" Index="9" />
+        </Pins>
+      </PinList>
+      <PinList Location="BOTTOM" Count="16">
+        <Pins>
+          <Pin Name="VDD12_BB" Type="NONEGPIO" Index="10"  />
+          <Pin Name="16M_XTAL_OUT" Type="NONEGPIO" Index="11"  />
+          <Pin Name="16M_XTAL_IN" Type="NONEGPIO" Index="12" />
+          <Pin Name="VDD12_PLL_XTAL_BTADC_FB" Type="NONEGPIO" Index="13"  />
+          <Pin Name="TK2/GPI69" Type="GPIO" Index="14" />
+          <Pin Name="TK3/GPI70" Type="GPIO" Index="15"  />
+          <Pin Name="VDD2P6_CPTCH" Type="NONEGPIO" Index="16"  />
+          <Pin Name="VDD31/VDD18" Type="NONEGPIO" Index="17"  />
+          <Pin Name="GPIO00" Type="GPIO" Index="18" GpioIndex="0" />
+          <Pin Name="UART_TXD/GPIO01" Type="GPIO" Index="19"  />
+          <Pin Name="UART_RXD/GPIO02" Type="GPIO" Index="20"  />
+          <Pin Name="GPIO03" Type="GPIO" Index="21" GpioIndex="3" />
+          <Pin Name="AON_GPIO00/GPIO63" Type="GPIO" Index="22" />
+          <Pin Name="AON_GPIO01/GPIO64" Type="GPIO" Index="23"  />
+          <Pin Name="GLB_RSTN/AON_GPIO04" Type="GPIO" Index="24"  />
+          <Pin Name="VDD31" Type="NONEGPIO" Index="25" />
+        </Pins>
+      </PinList>
+      <PinList Location="RIGHT" Count="9">
+        <Pins>
+          <Pin Name="VDD50_ADP" Type="NONEGPIO" Index="26"  />
+          <Pin Name="VDD42_BAT" Type="NONEGPIO" Index="27"  />
+          <Pin Name="VDD12_LX" Type="NONEGPIO" Index="28"  />
+          <Pin Name="VDD12_FB" Type="NONEGPIO" Index="29"  />
+          <Pin Name="GPIO07/BOOT_MODE" Type="GPIO" Index="30" />
+          <Pin Name="VDD08_LX" Type="NONEGPIO" Index="31"  />
+          <Pin Name="VDD42_DCDC" Type="NONEGPIO" Index="32" />
+          <Pin Name="VDD18_LX" Type="NONEGPIO" Index="33" />
+          <Pin Name="VDD18_FB" Type="NONEGPIO" Index="34"  />
+        </Pins>
+      </PinList>
+      <PinList Location="TOP" Count="16">
+        <Pins>
+          <Pin Name="VDD08_FB" Type="NONEGPIO" Index="35" />
+          <Pin Name="VDD_CORE" Type="NONEGPIO" Index="36"  />
+          <Pin Name="ADC0/GPIO71" Type="GPIO" Index="37"  />
+          <Pin Name="ADC1/GPIO72" Type="GPIO" Index="38"  />
+          <Pin Name="ADC2/GPIO73" Type="MICORGPIO" Index="39"  />
+          <Pin Name="ADC3/GPIO74" Type="MICORGPIO" Index="40"  />
+          <Pin Name="VDD12_AUXADC" Type="NONEGPIO" Index="41"  />
+          <Pin Name="MIC_BIAS_0" Type="MICBIAS" Index="42"  />
+          <Pin Name="MIC_BIAS_1" Type="MICBIAS" Index="43"  />
+          <Pin Name="MIC_P0" Type="MIC" Index="44"  />
+          <Pin Name="MIC_N0" Type="MIC" Index="45"  />
+          <Pin Name="MIC_P1" Type="MIC" Index="46"  />
+          <Pin Name="MIC_N1" Type="MIC" Index="47"  />
+          <Pin Name="MIC_P2" Type="MIC" Index="48"  />
+          <Pin Name="MIC_N2" Type="MIC" Index="49"  />
+          <Pin Name="VDD18_AUDIO" Type="NONEGPIO" Index="50"/>
+        </Pins>
+      </PinList>
+    </PinConfig>
+    <GPIOList>
+      <GPIO Index="14" Name="TK2/GPI69" GpioIndex="69"></GPIO>
+      <GPIO Index="15" Name="TK3/GPI70" GpioIndex="70"></GPIO>
+      <GPIO Index="18" Name="GPIO00" GpioIndex="0"></GPIO>
+      <GPIO Index="19" Name="UART_TXD/GPIO01" GpioIndex="1"></GPIO>
+      <GPIO Index="20" Name="UART_RXD/GPIO02" GpioIndex="2"></GPIO>
+      <GPIO Index="21" Name="GPIO03" GpioIndex="3"></GPIO>
+      <GPIO Index="22" Name="GPIO63" GpioIndex="63"></GPIO>
+      <GPIO Index="23" Name="GPIO64" GpioIndex="64"></GPIO>
+      <GPIO Index="24" Name="GLB_RSTN" GpioIndex="67"></GPIO>
+      <GPIO Index="30" Name="GPIO07/BOOT_MODE" GpioIndex="7"></GPIO>
+      <GPIO Index="37" Name="ADC0/GPIO71"  GpioIndex="71"></GPIO>
+      <GPIO Index="38" Name="ADC1/GPIO72" GpioIndex="72"></GPIO>
+      <GPIO Index="39" Name="ADC2/GPIO73" GpioIndex="73"></GPIO>
+      <GPIO Index="40" Name="ADC3/GPIO74" GpioIndex="74"></GPIO>
+      <GPIO Index="22" Name="AON_00" GpioIndex="91"></GPIO>
+      <GPIO Index="23" Name="AON_01" GpioIndex="92"></GPIO>
+      <GPIO Index="24" Name="AON_04" GpioIndex="95"></GPIO>
+    </GPIOList>
+    <AONList>
+      <AON Index="22" Name="AON_00" GpioIndex="91"></AON>
+      <AON Index="23" Name="AON_01" GpioIndex="92"></AON>
+      <AON Index="24" Name="AON_04" GpioIndex="95"></AON>
+    </AONList>
+    <MICList>
+      <MIC Index="44" MicIndex="0"></MIC>
+      <MIC Index="45" MicIndex="0"></MIC>
+      <MIC Index="46" MicIndex="1"></MIC>
+      <MIC Index="47" MicIndex="1"></MIC>
+      <MIC Index="48" MicIndex="2"></MIC>
+      <MIC Index="49" MicIndex="2"></MIC>
+      <MIC Index="39" MicIndex="3"></MIC>
+      <MIC Index="40" MicIndex="3"></MIC>
+    </MICList>
+    <MICBIASList>
+      <MICBIAS Index="42" MicBias="0"></MICBIAS>
+      <MICBIAS Index="43" MicBias="1"></MICBIAS>
+    </MICBIASList>
+    <pullConfig>
+      <pulltion Name="UART0" Type="UART">
+        <pullIOList>
+          <pullIO Index="255" Name="CTS" />
+          <pullIO Index="255" Name="RXD" />
+          <pullIO Index="255" Name="RTS" />
+          <pullIO Index="255" Name="TXD" />
+        </pullIOList>
+      </pulltion>
+      <pulltion Name="UART1" Type="UART">
+        <pullIOList>
+          <pullIO Index="255" Name="CTS" />
+          <pullIO Index="255" Name="RXD" />
+          <pullIO Index="255" Name="RTS" />
+          <pullIO Index="255" Name="TXD" />
+        </pullIOList>
+      </pulltion>
+      <pulltion Name="LED" Type="LED">
+        <pullIOList>
+          <pullIO Index="255" Name="LED0" />
+          <pullIO Index="255" Name="LED1" />
+          <pullIO Index="255" Name="LED2" />
+        </pullIOList>
+      </pulltion>
+    </pullConfig>
+    <MICConfig>
+      <MicItem MicBias="255" MicIndex="255" Name="VOICE_MAIN" ID="0" />
+      <MicItem MicBias="255" MicIndex="255" Name="ANC_FF" ID="1"/>
+      <MicItem MicBias="255" MicIndex="255" Name="ANC_FB" ID="2"/>
+      <MicItem MicBias="255" MicIndex="255" Name="VOICE_SECOND" ID="3"/>
+      <MicItem MicBias="255" MicIndex="255" Name="VOICE_THIRD" ID="4"/>
+      <MicItem MicBias="255" MicIndex="255" Name="VAD" ID="5"/>
+      <MicItem MicBias="255" MicIndex="255" Name="PLAY" Hide="1" ID="6"/>
+    </MICConfig>
+    <PreSet>
+      <pullIO Index="1" Name="SPK_RP" />
+      <pullIO Index="2" Name="SPK_RN" />
+      <pullIO Index="3" Name="VDD12_SPK" />
+      <pullIO Index="4" Name="SPK_LN" />
+      <pullIO Index="5" Name="SPK_LP" />
+      <pullIO Index="6" Name="RF_LNA" />
+      <pullIO Index="7" Name="RF_PA" />
+      <pullIO Index="8" Name="VDD12_PA" />
+      <pullIO Index="9" Name="GND_PA" />
+      <pullIO Index="10" Name="VDD12_BB" />
+      <pullIO Index="11" Name="16M_XTAL_OUT" />
+      <pullIO Index="12" Name="16M_XTAL_IN" />
+      <pullIO Index="13" Name="VDD12_PLL_XTAL_BTADC_FB" />
+      <pullIO Index="16" Name="VDD2P6_CPTCH" />
+      <pullIO Index="17" Name="VDD31/VDD18" />
+      <pullIO Index="25" Name="VDD31" />
+      <pullIO Index="26" Name="VDD50_ADP" />
+      <pullIO Index="27" Name="VDD42_BAT" />
+      <pullIO Index="28" Name="VDD12_LX" />
+      <pullIO Index="29" Name="VDD12_FB" />
+      <pullIO Index="31" Name="VDD08_LX" />
+      <pullIO Index="32" Name="VDD42_DCDC" />
+      <pullIO Index="33" Name="VDD18_LX" />
+      <pullIO Index="34" Name="VDD18_FB" />
+      <pullIO Index="35" Name="VDD08_FB" />
+      <pullIO Index="36" Name="VDD_CORE" />
+      <pullIO Index="41" Name="VDD12_AUXADC" />
+      <pullIO Index="42" Name="MIC_BIAS_0" />
+      <pullIO Index="43" Name="MIC_BIAS_1" />
+      <pullIO Index="44" Name="MIC_P0" />
+      <pullIO Index="45" Name="MIC_N0" />
+      <pullIO Index="46" Name="NIC_P1" />
+      <pullIO Index="47" Name="MIC_N1" />
+      <pullIO Index="48" Name="MIC_P2" />
+      <pullIO Index="49" Name="MIC_N2" />
+      <pullIO Index="50" Name="VDD18_AUDIO" />
+    </PreSet>
+    <UserKeyList>
+      <Key name ="KEY_KEY0" src="0" id="0"></Key>
+      <Key name ="KEY_KEY1" src="0" id="1"></Key>
+      <Key name ="KEY_KEY2" src="0" id="2"></Key>
+      <Key name ="KEY_KEY3" src="0" id="3"></Key>
+      <Key name ="KEY_KEY4" src="0" id="4"></Key>
+      <Key name ="KEY_KEY5" src="0" id="5"></Key>
+      <Key name ="KEY_KEY6" src="0" id="6"></Key>
+      <Key name ="KEY_KEY7" src="0" id="7"></Key>
+      <Key name ="KEY_KEY8" src="0" id="8"></Key>
+      <Key name ="KEY_KEY9" src="0" id="9"></Key>
+      <Key name ="KEY_KEY10" src="0" id="10"></Key>
+      <Key name ="TOUCH_KEY0" src="1" id="0"></Key>
+      <Key name ="TOUCH_KEY1" src="1" id="1"></Key>
+      <Key name ="external" src="2" id="0"></Key>
+    </UserKeyList>
+    <LedList>
+      <Led name="LED0" id="0"></Led>
+      <Led name="LED1" id="1"></Led>
+      <Led name="LED2" id="2"></Led>
+    </LedList>
+    <PinInfoList>
+      <PinInfo pull_name="UART0_CTS" id="0" pull="1" type="aon"/>
+      <PinInfo pull_name="UART0_RXD" id="1" pull="1" type="aon"/>
+      <PinInfo pull_name="UART0_RTS" id="2" pull="1" type="aon"/>
+      <PinInfo pull_name="UART0_TXD" id="3" pull="1" type="aon"/>
+      <PinInfo pull_name="UART1_CTS" id="4" pull="1" type="aon"/>
+      <PinInfo pull_name="UART1_RXD" id="5" pull="1" type="aon"/>
+      <PinInfo pull_name="UART1_RTS" id="6" pull="1" type="aon"/>
+      <PinInfo pull_name="UART1_TXD" id="7" pull="1" type="aon"/>
+      <PinInfo pull_name="LED_LED0" id="8"  pull="1" type="aon"/>
+      <PinInfo pull_name="LED_LED1" id="9"  pull="1" type="aon"/>
+      <PinInfo pull_name="LED_LED2" id="10" pull="1" type="aon"/>
+      <PinInfo pull_name="KEY_KEY0" id="11" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY1" id="12" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY2" id="13" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY3" id="14" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY4" id="15" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY5" id="16" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY6" id="17" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY7" id="18" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY8" id="19" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY9" id="20" pull="1" special_io="1"/>
+      <PinInfo pull_name="KEY_KEY10" id="21" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_POWER" id="22" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_INCOMING_CALL" id="23" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_OUTCOMING_CALL" id="24" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_ACTIVE_CALL" id="25" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_AUDIO_MUTE" id="26" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_SPI0_CS" id="27" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPIO_SPI0_CLK" id="28" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPIO_SPI0_MISO" id="29" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPIO_SPI0_MOSI" id="30" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_SPI1_CS" id="31" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_SPI1_CLK" id="32" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_SPI1_MISO" id="33" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_SPI1_MOSI" id="34" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_I2C0_SCL" id="35" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_I2C0_SDC" id="36" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_I2C1_SCL" id="37" pull="1" special_io="1" type="aon"/>
+      <PinInfo pull_name="GPI0_I2C1_SDC" id="38" pull="1" special_io="1" type="aon"/>
+      
+      <PinInfo pull_name="TOUCH_KEY0" id="96" pull="1" special_io="1"/>
+      <PinInfo pull_name="TOUCH_KEY1" id="97" pull="1" special_io="1"/>
+      <PinInfo pull_name="INEAR_KEY0" id="112" pull="1" special_io="1"/>
+      <PinInfo pull_name="INERA_KEY1" id="113" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE1" id="128" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE2" id="129" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE3" id="130" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE4" id="131" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE5" id="132" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE6" id="133" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE7" id="134" pull="1" special_io="1"/>
+      <PinInfo pull_name="GPIO_CUSTOMIZE8" id="135" pull="1" special_io="1"/>
+    </PinInfoList>
+  </chip>
+</IotOemConfigXml>

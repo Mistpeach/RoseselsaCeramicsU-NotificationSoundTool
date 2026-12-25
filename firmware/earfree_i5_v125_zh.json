@@ -1,0 +1,26 @@
+{
+  "code": "200",
+  "reason": "ok",
+  "data": {
+    "oid": "14",
+    "earType": "8",
+    "earTypeName": "EarFeel i5",
+    "keyId": "8",
+    "dongleId": null,
+    "donglePid": null,
+    "tag": 1,
+    "fileId": "1865605042582433794",
+    "version": 125,
+    "versionDescribe": "1、新增降噪梯度选择支持\n2、新增通透梯度选择支持\n3、新增提示音大小选择支持\n4、新增查找耳机支持",
+    "encodeData": "00000008000000010000012500004150",
+    "lang": "zh",
+    "otaUrl": "https://gd2-cdn.rosetechnic.com/data/2024-12-08/125.bin.txt-8faff4e5-8e81-4b8f-83d1-f341b769318b..webp?e=1798229362&token=xW4-x9hAIcl3ByVaqk_SB-aMIgvJL9jgmFeB11tI:156NClhXJkuST4EEFzFG41hBiqg=",
+    "minClientVersion": "4150",
+    "betaFlag": false,
+    "activeFlag": 1,
+    "updateUserId": null,
+    "updateTime": null,
+    "modifyRecords": null,
+    "keyName": null
+  }
+}

@@ -1,0 +1,6 @@
+Version: 1.0.0.1-debug
+Data: 2022-03-18 17:41:39
+Commid ID:
+    open_core : 52daa2007
+    stack     : 
+    phy       : 

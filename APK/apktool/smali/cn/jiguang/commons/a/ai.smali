@@ -1,0 +1,59 @@
+.class final Lcn/jiguang/commons/a/ai;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/os/Parcelable$Creator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Landroid/os/Parcelable$Creator<",
+        "Lcn/jiguang/commons/a/ah;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcn/jiguang/commons/a/ah;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1}, Lcn/jiguang/commons/a/ah;-><init>(Landroid/os/Parcel;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public final bridge synthetic newArray(I)[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-array p1, p1, [Lcn/jiguang/commons/a/ah;
+
+    .line 2
+    .line 3
+    return-object p1
+.end method

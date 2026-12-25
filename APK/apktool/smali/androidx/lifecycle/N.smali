@@ -1,0 +1,8 @@
+.class public interface abstract Landroidx/lifecycle/N;
+.super Ljava/lang/Object;
+.source "ViewModelStoreOwner.kt"
+
+
+# virtual methods
+.method public abstract getViewModelStore()Landroidx/lifecycle/M;
+.end method

@@ -1,0 +1,96 @@
+.class public abstract Lcom/google/crypto/tink/shaded/protobuf/w$c;
+.super Lcom/google/crypto/tink/shaded/protobuf/w;
+.source "GeneratedMessageLite.java"
+
+# interfaces
+.implements Lcom/google/crypto/tink/shaded/protobuf/S;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/crypto/tink/shaded/protobuf/w;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "c"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<MessageType:",
+        "Lcom/google/crypto/tink/shaded/protobuf/w$c<",
+        "TMessageType;TBuilderType;>;BuilderType:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lcom/google/crypto/tink/shaded/protobuf/w<",
+        "TMessageType;TBuilderType;>;",
+        "Lcom/google/crypto/tink/shaded/protobuf/S;"
+    }
+.end annotation
+
+
+# instance fields
+.field protected extensions:Lcom/google/crypto/tink/shaded/protobuf/s;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/crypto/tink/shaded/protobuf/s<",
+            "Lcom/google/crypto/tink/shaded/protobuf/w$d;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/crypto/tink/shaded/protobuf/w;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Lcom/google/crypto/tink/shaded/protobuf/s;->d:Lcom/google/crypto/tink/shaded/protobuf/s;
+
+    .line 5
+    .line 6
+    iput-object v0, p0, Lcom/google/crypto/tink/shaded/protobuf/w$c;->extensions:Lcom/google/crypto/tink/shaded/protobuf/s;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic b()Lcom/google/crypto/tink/shaded/protobuf/w$a;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/crypto/tink/shaded/protobuf/w;->v()Lcom/google/crypto/tink/shaded/protobuf/w$a;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public final bridge synthetic e()Lcom/google/crypto/tink/shaded/protobuf/w;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/crypto/tink/shaded/protobuf/w;->o()Lcom/google/crypto/tink/shaded/protobuf/w;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method

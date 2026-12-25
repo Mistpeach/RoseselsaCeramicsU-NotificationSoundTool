@@ -1,0 +1,7 @@
+{
+  "name": "CMF Headphone Pro patcher (sounds / stereo / sample rate)",
+  "chip": "bes1502p",
+  "version": "1.0",
+  "description": "dynamically replaces prompts for CMF Headphone Pro. optionally mutes prompts, and can patch the sample rate.",
+  "author": "nnonick"
+}

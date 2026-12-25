@@ -1,0 +1,100 @@
+[2026-12-25T22:33:03.347] server starting; CA=D:\乱七八糟\CeramicsU-Notification-sound\verification\mitm\ca.pem
+[2026-12-25T22:33:03.380] listening on ('127.0.0.1', 443)
+[2026-12-25T22:33:03.381] listening on ('::1', 443, 0, 0)
+[2026-12-25T22:33:03.381] READY
+[2026-12-25T22:33:15.634] REQ method=GET path=/health body_len=0 ua=
+[2026-12-25T22:33:15.635] http "GET /health HTTP/1.1" 200 -
+[2026-12-25T22:33:15.638] REQ method=GET path=/health body_len=0 ua=
+[2026-12-25T22:33:15.639] http "GET /health HTTP/1.1" 200 -
+[2026-12-25T22:33:20.030] REQ method=GET path=/ body_len=0 ua=curl/8.13.0
+[2026-12-25T22:33:20.032] PASS method=GET path=/ body_len=0
+[2026-12-25T22:33:20.196] http "GET / HTTP/1.1" 404 -
+[2026-12-25T22:33:20.196] PASS response status=404 bytes=70 path=/
+[2026-12-25T22:33:23.444] REQ method=POST path=/app/ota/v2/get-by-key-id-and-tag body_len=56 ua=curl/8.13.0
+[2026-12-25T22:33:23.446] http "POST /app/ota/v2/get-by-key-id-and-tag HTTP/1.1" 200 -
+[2026-12-25T22:33:23.447] INTERCEPT metadata response version=84 lang= template=D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83.json
+[2026-12-25T22:33:56.474] server starting; CA=D:\乱七八糟\CeramicsU-Notification-sound\verification\mitm\ca.pem
+[2026-12-25T22:33:56.487] listening on ('127.0.0.1', 443)
+[2026-12-25T22:33:56.487] listening on ('::1', 443, 0, 0)
+[2026-12-25T22:33:56.488] READY
+[2026-12-25T22:36:15.427] REQ method=GET path=/health body_len=0 ua=Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133
+[2026-12-25T22:36:15.428] http "GET /health HTTP/1.1" 200 -
+[2026-12-25T22:36:34.050] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:34.050] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:36:34.052] REQ method=GET path=/app/getInfo body_len=0 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:34.053] PASS method=GET path=/app/getInfo body_len=0
+[2026-12-25T22:36:34.172] REQ method=POST path=/app/ear_type/get_earType_by_name body_len=24 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:34.173] PASS method=POST path=/app/ear_type/get_earType_by_name body_len=24
+[2026-12-25T22:36:34.200] http "GET /app/getInfo HTTP/1.1" 200 -
+[2026-12-25T22:36:34.201] PASS response status=200 bytes=516 path=/app/getInfo
+[2026-12-25T22:36:34.233] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:36:34.234] PASS response status=200 bytes=99 path=/member/message/inbox/unread-count
+[2026-12-25T22:36:34.337] http "POST /app/ear_type/get_earType_by_name HTTP/1.1" 200 -
+[2026-12-25T22:36:34.338] PASS response status=200 bytes=1335 path=/app/ear_type/get_earType_by_name
+[2026-12-25T22:36:34.619] REQ method=POST path=/app/banner/get_banner_List body_len=0 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:34.620] PASS method=POST path=/app/banner/get_banner_List body_len=0
+[2026-12-25T22:36:34.745] http "POST /app/banner/get_banner_List HTTP/1.1" 200 -
+[2026-12-25T22:36:34.746] PASS response status=200 bytes=1436 path=/app/banner/get_banner_List
+[2026-12-25T22:36:38.018] REQ method=POST path=/app/phone/push body_len=171 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:38.019] PASS method=POST path=/app/phone/push body_len=171
+[2026-12-25T22:36:38.283] http "POST /app/phone/push HTTP/1.1" 200 -
+[2026-12-25T22:36:38.284] PASS response status=200 bytes=64 path=/app/phone/push
+[2026-12-25T22:36:56.813] REQ method=POST path=/app/ear_theme/list body_len=57 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:56.814] PASS method=POST path=/app/ear_theme/list body_len=57
+[2026-12-25T22:36:56.948] http "POST /app/ear_theme/list HTTP/1.1" 200 -
+[2026-12-25T22:36:56.948] PASS response status=200 bytes=71 path=/app/ear_theme/list
+[2026-12-25T22:36:58.838] REQ method=POST path=/app/ear_theme/list body_len=57 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:58.839] PASS method=POST path=/app/ear_theme/list body_len=57
+[2026-12-25T22:36:58.992] http "POST /app/ear_theme/list HTTP/1.1" 200 -
+[2026-12-25T22:36:58.993] PASS response status=200 bytes=76 path=/app/ear_theme/list
+[2026-12-25T22:36:59.350] REQ method=POST path=/app/ota/v2/get-by-key-id-and-tag body_len=74 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:36:59.351] metadata request body={"keyId":"ceramics-u","pid":"","tag":1,"clientVersion":"5539","lang":"zh"}
+[2026-12-25T22:36:59.352] http "POST /app/ota/v2/get-by-key-id-and-tag HTTP/1.1" 200 -
+[2026-12-25T22:36:59.352] INTERCEPT metadata response version=84 lang=zh template=D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83.json
+[2026-12-25T22:37:01.770] REQ method=POST path=/app/device/push body_len=180 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:37:01.771] PASS method=POST path=/app/device/push body_len=180
+[2026-12-25T22:37:01.911] http "POST /app/device/push HTTP/1.1" 200 -
+[2026-12-25T22:37:01.912] PASS response status=200 bytes=64 path=/app/device/push
+[2026-12-25T22:38:52.864] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:38:52.866] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:38:53.017] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:38:53.018] PASS response status=200 bytes=99 path=/member/message/inbox/unread-count
+[2026-12-25T22:38:55.772] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:38:55.773] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:38:55.918] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:38:55.919] PASS response status=200 bytes=94 path=/member/message/inbox/unread-count
+[2026-12-25T22:40:16.158] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:40:16.159] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:40:16.316] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:40:16.317] PASS response status=200 bytes=99 path=/member/message/inbox/unread-count
+[2026-12-25T22:40:40.010] REQ method=GET path=/ota/ceramics_u_v83_i5zh_mod.bin.txt body_len=0 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:40:40.012] http "GET /ota/ceramics_u_v83_i5zh_mod.bin.txt HTTP/1.1" 200 -
+[2026-12-25T22:40:40.015] INTERCEPT package response bytes=2217826 path=/ota/ceramics_u_v83_i5zh_mod.bin.txt
+[2026-12-25T22:44:20.818] REQ method=POST path=/app/ear_theme/list body_len=57 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:44:20.819] PASS method=POST path=/app/ear_theme/list body_len=57
+[2026-12-25T22:44:20.973] http "POST /app/ear_theme/list HTTP/1.1" 200 -
+[2026-12-25T22:44:20.974] PASS response status=200 bytes=76 path=/app/ear_theme/list
+[2026-12-25T22:44:23.695] REQ method=POST path=/app/device/push body_len=180 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:44:23.696] PASS method=POST path=/app/device/push body_len=180
+[2026-12-25T22:44:23.772] REQ method=POST path=/app/device/push body_len=180 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:44:23.772] PASS method=POST path=/app/device/push body_len=180
+[2026-12-25T22:44:23.864] http "POST /app/device/push HTTP/1.1" 200 -
+[2026-12-25T22:44:23.865] PASS response status=200 bytes=69 path=/app/device/push
+[2026-12-25T22:44:23.935] http "POST /app/device/push HTTP/1.1" 200 -
+[2026-12-25T22:44:23.935] PASS response status=200 bytes=69 path=/app/device/push
+[2026-12-25T22:45:47.918] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:45:47.918] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:45:48.077] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:45:48.078] PASS response status=200 bytes=99 path=/member/message/inbox/unread-count
+[2026-12-25T22:46:09.840] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:46:09.842] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:46:09.985] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:46:09.985] PASS response status=200 bytes=99 path=/member/message/inbox/unread-count
+[2026-12-25T22:46:36.820] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:46:36.825] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:46:36.983] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:46:36.984] PASS response status=200 bytes=94 path=/member/message/inbox/unread-count
+[2026-12-25T22:46:51.336] REQ method=POST path=/member/message/inbox/unread-count body_len=53 ua=Dart/3.11 (dart:io)
+[2026-12-25T22:46:51.337] PASS method=POST path=/member/message/inbox/unread-count body_len=53
+[2026-12-25T22:46:51.486] http "POST /member/message/inbox/unread-count HTTP/1.1" 200 -
+[2026-12-25T22:46:51.487] PASS response status=200 bytes=94 path=/member/message/inbox/unread-count

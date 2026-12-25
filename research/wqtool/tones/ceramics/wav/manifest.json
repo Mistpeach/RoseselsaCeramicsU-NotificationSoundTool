@@ -1,0 +1,388 @@
+{
+  "tone_num": 19,
+  "lang_num": 2,
+  "sample_freq": 16000,
+  "codec": 0,
+  "clips": [
+    {
+      "tone": 0,
+      "lang": 0,
+      "offset": 185412,
+      "len": 5130,
+      "sample": 10800,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t00.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 1,
+      "lang": 0,
+      "offset": 180108,
+      "len": 5301,
+      "sample": 11160,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t01.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 2,
+      "lang": 0,
+      "offset": 116660,
+      "len": 10716,
+      "sample": 22560,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t02.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 3,
+      "lang": 0,
+      "offset": 137012,
+      "len": 11514,
+      "sample": 24240,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t03.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 4,
+      "lang": 0,
+      "offset": 148528,
+      "len": 7980,
+      "sample": 16800,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t04.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 5,
+      "lang": 0,
+      "offset": 163520,
+      "len": 7923,
+      "sample": 16680,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t05.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 6,
+      "lang": 0,
+      "offset": 156508,
+      "len": 7011,
+      "sample": 14760,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t06.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 7,
+      "lang": 0,
+      "offset": 110900,
+      "len": 5757,
+      "sample": 12120,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t07.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 8,
+      "lang": 0,
+      "offset": 127376,
+      "len": 9633,
+      "sample": 20280,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t08.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 9,
+      "lang": 0,
+      "offset": 190544,
+      "len": 6555,
+      "sample": 13800,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t09.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 10,
+      "lang": 0,
+      "offset": 197100,
+      "len": 8151,
+      "sample": 17160,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t10.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 11,
+      "lang": 0,
+      "offset": 171444,
+      "len": 8664,
+      "sample": 18240,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t11.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 12,
+      "lang": 0,
+      "offset": 229652,
+      "len": 8550,
+      "sample": 18051,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t12.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 13,
+      "lang": 0,
+      "offset": 238204,
+      "len": 7980,
+      "sample": 16810,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t13.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 14,
+      "lang": 0,
+      "offset": 246184,
+      "len": 8151,
+      "sample": 17231,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t14.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 15,
+      "lang": 0,
+      "offset": 254336,
+      "len": 2223,
+      "sample": 4687,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t15.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 16,
+      "lang": 0,
+      "offset": 256560,
+      "len": 4731,
+      "sample": 9973,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t16.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 17,
+      "lang": 0,
+      "offset": 261292,
+      "len": 12711,
+      "sample": 26760,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t17.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 18,
+      "lang": 0,
+      "offset": 287744,
+      "len": 342,
+      "sample": 720,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l0_t18.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 0,
+      "lang": 1,
+      "offset": 80968,
+      "len": 8265,
+      "sample": 17400,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t00.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 1,
+      "lang": 1,
+      "offset": 72588,
+      "len": 8379,
+      "sample": 17640,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t01.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 2,
+      "lang": 1,
+      "offset": 640,
+      "len": 4902,
+      "sample": 10320,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t02.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 3,
+      "lang": 1,
+      "offset": 20252,
+      "len": 6555,
+      "sample": 13800,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t03.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 4,
+      "lang": 1,
+      "offset": 26808,
+      "len": 8778,
+      "sample": 18480,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t04.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 5,
+      "lang": 1,
+      "offset": 51608,
+      "len": 8721,
+      "sample": 18360,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t05.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 6,
+      "lang": 1,
+      "offset": 35588,
+      "len": 8151,
+      "sample": 17160,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t06.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 7,
+      "lang": 1,
+      "offset": 43740,
+      "len": 7866,
+      "sample": 16560,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t07.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 8,
+      "lang": 1,
+      "offset": 5544,
+      "len": 14706,
+      "sample": 30960,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t08.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 9,
+      "lang": 1,
+      "offset": 89236,
+      "len": 7410,
+      "sample": 15600,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t09.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 10,
+      "lang": 1,
+      "offset": 96648,
+      "len": 14250,
+      "sample": 30000,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t10.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 11,
+      "lang": 1,
+      "offset": 60332,
+      "len": 12255,
+      "sample": 25800,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t11.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 12,
+      "lang": 1,
+      "offset": 205252,
+      "len": 8892,
+      "sample": 18720,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t12.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 13,
+      "lang": 1,
+      "offset": 214144,
+      "len": 7353,
+      "sample": 15480,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t13.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 14,
+      "lang": 1,
+      "offset": 221500,
+      "len": 8151,
+      "sample": 17160,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t14.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 15,
+      "lang": 1,
+      "offset": 254336,
+      "len": 2223,
+      "sample": 4687,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t15.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 16,
+      "lang": 1,
+      "offset": 256560,
+      "len": 4731,
+      "sample": 9973,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t16.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 17,
+      "lang": 1,
+      "offset": 274004,
+      "len": 13737,
+      "sample": 28920,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t17.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 18,
+      "lang": 1,
+      "offset": 287744,
+      "len": 342,
+      "sample": 720,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\ceramics\\wav\\ceramics_l1_t18.wav",
+      "stderr": ""
+    }
+  ]
+}

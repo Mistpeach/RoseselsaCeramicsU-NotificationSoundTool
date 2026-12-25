@@ -1,0 +1,82 @@
+=== validation start ===
+PASS | original outer magic | 076e7033
+PASS | original outer payload length | 1082159 vs 1082159
+PASS | original outer CRC | 0x5e94109c vs 0x5e94109c
+PASS | original package magic | 0xabcd6543
+PASS | original image table CRC | 0x9772dfc9 vs 0x9772dfc9
+PASS | original image data CRC | 0x191c516f vs 0x191c516f
+PASS | original image data exact | 1082023 vs 1082023
+PASS | modified outer magic | 076e7033
+PASS | modified outer payload length | 1108895 vs 1108895
+PASS | modified outer CRC | 0xfe1376dc vs 0xfe1376dc
+PASS | modified package magic | 0xabcd6543
+PASS | modified image table CRC | 0x71107f47 vs 0x71107f47
+PASS | modified image data CRC | 0x813e38f1 vs 0x813e38f1
+PASS | modified image data exact | 1108759 vs 1108759
+PASS | package header 16 bytes unchanged | magic/fwver/type_id/sign
+PASS | outer prefix (magic/vid/pid/version) unchanged | 076e70331001
+PASS | outer zero field unchanged | 00 00 00 00
+PASS | image count unchanged | 7 vs 7
+PASS | type_id unchanged | 0x7f
+PASS | sign field off | 0xffffffff
+PASS | layout/tone indices unique | [0],[6]
+PASS | image entry 1 unchanged | [1736, 963, 1, 0] -> [1736, 963, 1, 0]
+PASS | image entry 2 unchanged | [1736, 967, 0, 0] -> [1736, 967, 0, 0]
+PASS | image entry 3 unchanged | [527692, 278293, 65536, 835584] -> [527692, 278293, 65536, 835584]
+PASS | image entry 4 unchanged | [454664, 289115, 835584, 1581056] -> [454664, 289115, 835584, 1581056]
+PASS | image entry 5 unchanged | [444300, 246119, 1581056, 2236416] -> [444300, 246119, 1581056, 2236416]
+PASS | modified image 0 decompressed size matches table | 244 vs 244
+PASS | modified image 1 decompressed size matches table | 1736 vs 1736
+PASS | modified image 2 decompressed size matches table | 1736 vs 1736
+PASS | modified image 3 decompressed size matches table | 527692 vs 527692
+PASS | image 3 ImagePack guard | 0xa4e49a17
+PASS | image 3 ImagePack CRC
+PASS | modified image 4 decompressed size matches table | 454664 vs 454664
+PASS | image 4 ImagePack guard | 0xa4e49a17
+PASS | image 4 ImagePack CRC
+PASS | modified image 5 decompressed size matches table | 444300 vs 444300
+PASS | image 5 ImagePack guard | 0xa4e49a17
+PASS | image 5 ImagePack CRC
+PASS | modified image 6 decompressed size matches table | 315600 vs 315600
+PASS | image 6 ImagePack guard | 0xa4e49a17
+PASS | image 6 ImagePack CRC
+PASS | image 1 decompressed bytes unchanged | a1c4433c547d1dd2
+PASS | image 2 decompressed bytes unchanged | 4c1ae5a8f4c20204
+PASS | image 3 decompressed bytes unchanged | b7fc32b7f2202c5e
+PASS | image 4 decompressed bytes unchanged | f8269d6f00b1e5d7
+PASS | image 5 decompressed bytes unchanged | 0bc49f34d9019a91
+PASS | layout image length 244 | 244
+PASS | layout only TONE used field changed | diff offsets [116, 117]
+PASS | modified TONE image equals build intermediate | 0b85596656fe1e08
+PASS | modified layout image equals build intermediate | 10f14af73ccceb94
+PASS | modified TONE image guard | 0xa4e49a17
+PASS | modified TONE image rawlen | 315600 vs 315600
+PASS | modified TONE image CRC | 0xaed03a64
+PASS | original TONE image guard | 0xa4e49a17
+PASS | original TONE image rawlen | 288120 vs 288120
+PASS | original TONE image CRC | 0x3f823c52
+PASS | i5 source TONE image guard | 0xa4e49a17
+PASS | i5 source TONE image rawlen | 114764 vs 114764
+PASS | i5 source TONE image CRC | 0x51e4dcf2
+PASS | modified TONE tone_num=19 | 19
+PASS | modified TONE language_num=2 | 2
+PASS | modified TONE version=1 codec=0 sample_freq=16000 | 1,0,16000
+PASS | modified TONE header rfu/target preserved
+PASS | modified TONE item count 38 | 38
+PASS | all TONE items/audio/metadata match expected mapping
+PASS | TONE data region contiguous to end | 315568 vs 315568
+PASS | TONE image header rawlen matches body | 315568 vs 315568
+PASS | layout TONE used matches body | 315568 vs 315568
+PASS | package TONE entry uncompressed length matches image file | 315600 vs 315600
+PASS | package TONE entry compressed length matches chunk | 293180 vs 293180
+PASS | package layout entry compressed length matches chunk | 122 vs 122
+PASS | new payload fits staging free space | 1108895 <= 1224704, margin 115809
+PASS | new TONE image fits TONE region | 315600 <= 409600, margin 94000
+PASS | hex text decodes to binary
+PASS | hex text no whitespace
+PASS | hex text SHA matches manifest
+PASS | binary SHA matches manifest
+PASS | original binary SHA matches manifest base_total_sha256
+PASS | all 38 decoded WAVs match expected source/target content
+signature-string scan on modified code images (informational): {"3": [], "4": [], "5": []}
+checks total 79 failed 0

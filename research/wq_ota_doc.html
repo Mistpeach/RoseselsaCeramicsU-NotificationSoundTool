@@ -1,0 +1,598 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ota &mdash; WQ-CORE 开发手册  文档</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7d86a446"></script>
+      <script src="../../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/translations.js?v=beaddf03"></script>
+      <script src="../../_static/js/default.js"></script>
+      <script src="../../_static/js/narrow.js"></script>
+      <script src="../../_static/js/wavedrom.min.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../../genindex.html" />
+    <link rel="search" title="搜索" href="../../search.html" />
+    <link rel="next" title="Pipeline" href="pipeline.html" />
+    <link rel="prev" title="MbedTLS" href="mbedtls.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html" class="icon icon-home">
+            WQ-CORE 开发手册
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../guide/introduce.html">简介</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../quick_start/1_Overview.html">快速上手指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../advance/1_Advance_index.html">进阶指南</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../api_summary.html">用户手册</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../arch/arch_summary.html">芯片</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../driver/driver_summary.html">驱动</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="components_summary.html">组件</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="audsys.html">AudSys</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bootmap.html">BootMap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="codec_factory.html">Codec Factory</a></li>
+<li class="toctree-l3"><a class="reference internal" href="cpu_usage.html">CPU Usage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dbglog.html">Debug Log</a></li>
+<li class="toctree-l3"><a class="reference internal" href="debug.html">Debug</a></li>
+<li class="toctree-l3"><a class="reference internal" href="extern_flash.html">Extern Flash</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dfs.html">Dfs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="fatfs.html">FAT 文件系统</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generic_transmission.html">Generic Transmission</a></li>
+<li class="toctree-l3"><a class="reference internal" href="heap.html">Heap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="ipc.html">IPC</a></li>
+<li class="toctree-l3"><a class="reference internal" href="key_value.html">KEY value</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mbedtls.html">MbedTLS</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Ota</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id1">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#api">API 介绍</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="pipeline.html">Pipeline</a></li>
+<li class="toctree-l3"><a class="reference internal" href="power_mgnt.html">电源管理</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sd_card.html">Sd_card</a></li>
+<li class="toctree-l3"><a class="reference internal" href="share_memory.html">Share Memory</a></li>
+<li class="toctree-l3"><a class="reference internal" href="share_task.html">Share Task</a></li>
+<li class="toctree-l3"><a class="reference internal" href="storage_controller.html">Storage Controller</a></li>
+<li class="toctree-l3"><a class="reference internal" href="utils.html">Utils</a></li>
+<li class="toctree-l3"><a class="reference internal" href="usb.html">USB</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../os/os_summary.html">实时操作系统</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">WQ-CORE 开发手册</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../api_summary.html">用户手册</a></li>
+          <li class="breadcrumb-item"><a href="components_summary.html">组件</a></li>
+      <li class="breadcrumb-item active">Ota</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../../_sources/api/components/ota.rst.txt" rel="nofollow"> 查看页面源码</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="ota">
+<h1>Ota<a class="headerlink" href="#ota" title="Link to this heading"></a></h1>
+<section id="id1">
+<h2>概述<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
+<p>OTA技术（Over-the-Air Technology）是一种允许数据和服务通过无线方式远程发送到移动设备的技术。
+我们为用户提供完备的固件升级服务流程，具体可参考ota.md。</p>
+</section>
+<section id="api">
+<h2>API 介绍<a class="headerlink" href="#api" title="Link to this heading"></a></h2>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-defines">Defines</p>
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.OTA_SIZE_UNKNOWN">
+<span class="target" id="group__OTA_1ga2b59e5257a669f4d42123b914659b13c"></span><span class="sig-name descname"><span class="n"><span class="pre">OTA_SIZE_UNKNOWN</span></span></span><a class="headerlink" href="#c.OTA_SIZE_UNKNOWN" title="Link to this definition"></a><br /></dt>
+<dd><p>Used for <a class="reference internal" href="#group__OTA_1gac8aa8124674be00464628dab5692ef52"><span class="std std-ref">wq_ota_begin()</span></a> if new image size is unknown </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.IMAGE_DESC_MAGIC_WORD">
+<span class="target" id="group__OTA_1ga6bc67aa7b947eadf2192dd27e0527174"></span><span class="sig-name descname"><span class="n"><span class="pre">IMAGE_DESC_MAGIC_WORD</span></span></span><a class="headerlink" href="#c.IMAGE_DESC_MAGIC_WORD" title="Link to this definition"></a><br /></dt>
+<dd><p>The magic word for the <a class="reference internal" href="#structimage__desc__t"><span class="std std-ref">image_desc_t</span></a> structure. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.TLV_ID_FW_HASH">
+<span class="target" id="group__OTA_1ga3f6a058f8da777f22f8bdb248b66454d"></span><span class="sig-name descname"><span class="n"><span class="pre">TLV_ID_FW_HASH</span></span></span><a class="headerlink" href="#c.TLV_ID_FW_HASH" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.TLV_ID_FW_SIG">
+<span class="target" id="group__OTA_1ga5186c0aa19c498892c2d096009ae84ed"></span><span class="sig-name descname"><span class="n"><span class="pre">TLV_ID_FW_SIG</span></span></span><a class="headerlink" href="#c.TLV_ID_FW_SIG" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-typedefs">Typedefs</p>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv410image_desc">
+<span id="_CPPv310image_desc"></span><span id="_CPPv210image_desc"></span><span id="image_desc"></span><span class="target" id="group__ota__struct_1ga12e8efeff5300bc2ebc173d39ba38900"></span><span class="k"><span class="pre">typedef</span></span><span class="w"> </span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv412image_desc_t" title="image_desc_t"><span class="n"><span class="pre">image_desc_t</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_desc</span></span></span><a class="headerlink" href="#_CPPv410image_desc" title="Link to this definition"></a><br /></dt>
+<dd><p>image header description , describe information of compressed image block. </p>
+</dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv419secure_tlv_header_t">
+<span id="_CPPv319secure_tlv_header_t"></span><span id="_CPPv219secure_tlv_header_t"></span><span id="secure_tlv_header_t"></span><span class="target" id="group__ota__struct_1ga77136de517d924be3cc1e6679fea3ac2"></span><span class="k"><span class="pre">typedef</span></span><span class="w"> </span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv417secure_tlv_header" title="secure_tlv_header"><span class="n"><span class="pre">secure_tlv_header</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">secure_tlv_header_t</span></span></span><a class="headerlink" href="#_CPPv419secure_tlv_header_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Description about secure tlv data header. </p>
+</dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv428secure_ota_firmware_header_t">
+<span id="_CPPv328secure_ota_firmware_header_t"></span><span id="_CPPv228secure_ota_firmware_header_t"></span><span id="secure_ota_firmware_header_t"></span><span class="target" id="group__ota__struct_1gab16981513da3020fd04eb0c4f7d0452f"></span><span class="k"><span class="pre">typedef</span></span><span class="w"> </span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv426secure_ota_firmware_header" title="secure_ota_firmware_header"><span class="n"><span class="pre">secure_ota_firmware_header</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">secure_ota_firmware_header_t</span></span></span><a class="headerlink" href="#_CPPv428secure_ota_firmware_header_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Description about secure image header. </p>
+</dd></dl>
+
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv412ota_handle_t">
+<span id="_CPPv312ota_handle_t"></span><span id="_CPPv212ota_handle_t"></span><span id="ota_handle_t"></span><span class="target" id="group__OTA_1ga8e291293b32122975cc68551a6ddaa5e"></span><span class="k"><span class="pre">typedef</span></span><span class="w"> </span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ota_handle_t</span></span></span><a class="headerlink" href="#_CPPv412ota_handle_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Opaque handle for an application OTA update. </p>
+<p><a class="reference internal" href="#group__OTA_1gac8aa8124674be00464628dab5692ef52"><span class="std std-ref">wq_ota_begin()</span></a> returns a handle which is then used for subsequent calls to wq_ota_write() and <a class="reference internal" href="#group__OTA_1ga75be2323690508cf84b10ee70eb17eba"><span class="std std-ref">wq_ota_end()</span></a>. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-functions">Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv412wq_ota_begin6size_tP12ota_handle_t">
+<span id="_CPPv312wq_ota_begin6size_tP12ota_handle_t"></span><span id="_CPPv212wq_ota_begin6size_tP12ota_handle_t"></span><span id="wq_ota_begin__s.ota_handle_tP"></span><span class="target" id="group__OTA_1gac8aa8124674be00464628dab5692ef52"></span><a class="reference internal" href="utils.html#_CPPv46WQ_RET" title="WQ_RET"><span class="n"><span class="pre">WQ_RET</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_begin</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">image_size</span></span>, <a class="reference internal" href="#_CPPv412ota_handle_t" title="ota_handle_t"><span class="n"><span class="pre">ota_handle_t</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">out_handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv412wq_ota_begin6size_tP12ota_handle_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Commence an OTA update writing to the specified zone. </p>
+<p>The ota zone is erased to the specified compressed ota package size.</p>
+<p>If package size is not yet known, pass 0 or OTA_SIZE_UNKNOWN which will cause the entire zone to be erased.</p>
+<p>On success, this function allocates memory that remains in use until <a class="reference internal" href="#group__OTA_1ga75be2323690508cf84b10ee70eb17eba"><span class="std std-ref">wq_ota_end()</span></a> is called with the returned handle.</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>image_size</strong> -- Size of new OTA compressed package image. Ota zone will be erased in order to receive this size of image. If 0 or OTA_SIZE_UNKNOWN, the entire zone is erased. </p></li>
+<li><p><strong>out_handle</strong> -- On success, returns a handle(&gt;0) which should be used for subsequent wq_ota_write() and <a class="reference internal" href="#group__OTA_1ga75be2323690508cf84b10ee70eb17eba"><span class="std std-ref">wq_ota_end()</span></a> calls.</p></li>
+</ul>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><ul class="simple">
+<li><p>WQ_RET_OK: OTA operation commenced successfully.</p></li>
+<li><p>WQ_RET_*: zone or out_handle arguments were NULL,or other internal error happened,like erase flash failed </p></li>
+</ul>
+</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv419wq_ota_resume_begin6size_t8uint32_tP12ota_handle_t">
+<span id="_CPPv319wq_ota_resume_begin6size_t8uint32_tP12ota_handle_t"></span><span id="_CPPv219wq_ota_resume_begin6size_t8uint32_tP12ota_handle_t"></span><span id="wq_ota_resume_begin__s.uint32_t.ota_handle_tP"></span><span class="target" id="group__OTA_1gac75256a143dc866c91dae6680522955b"></span><a class="reference internal" href="utils.html#_CPPv46WQ_RET" title="WQ_RET"><span class="n"><span class="pre">WQ_RET</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_resume_begin</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">image_size</span></span>, <span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">offset</span></span>, <a class="reference internal" href="#_CPPv412ota_handle_t" title="ota_handle_t"><span class="n"><span class="pre">ota_handle_t</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">out_handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419wq_ota_resume_begin6size_t8uint32_tP12ota_handle_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Commence an OTA update with resume broken transfe. </p>
+<p>On success, this function allocates memory that remains in use until <a class="reference internal" href="#group__OTA_1ga75be2323690508cf84b10ee70eb17eba"><span class="std std-ref">wq_ota_end()</span></a> is called with the returned handle.</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>image_size</strong> -- Size of new OTA compressed package image. Ota zone will be erased in order to receive this size of image. If 0 or OTA_SIZE_UNKNOWN, the entire zone is erased. </p></li>
+<li><p><strong>offset</strong> -- offset of wrote data in ota zone. </p></li>
+<li><p><strong>out_handle</strong> -- On success, returns a handle(&gt;0) which should be used for subsequent wq_ota_write() and <a class="reference internal" href="#group__OTA_1ga75be2323690508cf84b10ee70eb17eba"><span class="std std-ref">wq_ota_end()</span></a> calls.</p></li>
+</ul>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><ul class="simple">
+<li><p>WQ_RET_OK: OTA operation commenced successfully.</p></li>
+<li><p>WQ_RET_*: zone or out_handle arguments were NULL,or other internal error happened,like erase flash failed </p></li>
+</ul>
+</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv417wq_ota_write_data12ota_handle_tPKv6size_t8uint32_t">
+<span id="_CPPv317wq_ota_write_data12ota_handle_tPKv6size_t8uint32_t"></span><span id="_CPPv217wq_ota_write_data12ota_handle_tPKv6size_t8uint32_t"></span><span id="wq_ota_write_data__ota_handle_t.voidCP.s.uint32_t"></span><span class="target" id="group__OTA_1ga63d0130c9dc7d0f2d254041fdbb918e6"></span><a class="reference internal" href="utils.html#_CPPv46WQ_RET" title="WQ_RET"><span class="n"><span class="pre">WQ_RET</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_write_data</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv412ota_handle_t" title="ota_handle_t"><span class="n"><span class="pre">ota_handle_t</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">handle</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">size</span></span>, <span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">offset</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv417wq_ota_write_data12ota_handle_tPKv6size_t8uint32_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Write OTA compressed package to OTA zone. </p>
+<p>This function can be called multiple times as data is received during the OTA operation. Data is written sequentially to flash.</p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>handle</strong> -- Handle obtained from wq_ota_begin </p></li>
+<li><p><strong>data</strong> -- Data buffer to write </p></li>
+<li><p><strong>size</strong> -- Size of data buffer in bytes. </p></li>
+<li><p><strong>offset</strong> -- Flash write offset of ota partition.</p></li>
+</ul>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><ul class="simple">
+<li><p>WQ_RET_OK: Data was written to flash successfully.</p></li>
+<li><p>WQ_RET_*: ota not begin firstly or handle arguments were NULL,or other internal error happened,like write flash failed </p></li>
+</ul>
+</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv416wq_ota_read_data12ota_handle_tPv6size_t8uint32_t">
+<span id="_CPPv316wq_ota_read_data12ota_handle_tPv6size_t8uint32_t"></span><span id="_CPPv216wq_ota_read_data12ota_handle_tPv6size_t8uint32_t"></span><span id="wq_ota_read_data__ota_handle_t.voidP.s.uint32_t"></span><span class="target" id="group__OTA_1ga79d645ccf7479794de9c4a1581a8b478"></span><a class="reference internal" href="utils.html#_CPPv46WQ_RET" title="WQ_RET"><span class="n"><span class="pre">WQ_RET</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_read_data</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv412ota_handle_t" title="ota_handle_t"><span class="n"><span class="pre">ota_handle_t</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">handle</span></span>, <span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">size</span></span>, <span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">offset</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv416wq_ota_read_data12ota_handle_tPv6size_t8uint32_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Read OTA compressed package from OTA zone. </p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>handle</strong> -- Handle obtained from wq_ota_begin </p></li>
+<li><p><strong>data</strong> -- Data buffer from read </p></li>
+<li><p><strong>size</strong> -- Size of data buffer in bytes. </p></li>
+<li><p><strong>offset</strong> -- Flash read offset of ota partition.</p></li>
+</ul>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><ul class="simple">
+<li><p>WQ_RET_OK: Data was read to flash successfully.</p></li>
+<li><p>WQ_RET_*: ota not begin firstly or handle arguments were NULL,or other internal error happened,like read flash failed </p></li>
+</ul>
+</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv413wq_ota_verify12ota_handle_t">
+<span id="_CPPv313wq_ota_verify12ota_handle_t"></span><span id="_CPPv213wq_ota_verify12ota_handle_t"></span><span id="wq_ota_verify__ota_handle_t"></span><span class="target" id="group__OTA_1ga747ac76c8766457a5420af334ed5e1eb"></span><a class="reference internal" href="utils.html#_CPPv46WQ_RET" title="WQ_RET"><span class="n"><span class="pre">WQ_RET</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_verify</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv412ota_handle_t" title="ota_handle_t"><span class="n"><span class="pre">ota_handle_t</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv413wq_ota_verify12ota_handle_t" title="Link to this definition"></a><br /></dt>
+<dd><p>OTA update and validate newly written app image. </p>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>handle</strong> -- Handle obtained from <a class="reference internal" href="#group__OTA_1gac8aa8124674be00464628dab5692ef52"><span class="std std-ref">wq_ota_begin()</span></a>.</p>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><ul class="simple">
+<li><p>WQ_RET_OK: Newly written OTA app image is valid.</p></li>
+<li><p>WQ_RET_*: OTA handle was not found. </p></li>
+</ul>
+</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv410wq_ota_end12ota_handle_t">
+<span id="_CPPv310wq_ota_end12ota_handle_t"></span><span id="_CPPv210wq_ota_end12ota_handle_t"></span><span id="wq_ota_end__ota_handle_t"></span><span class="target" id="group__OTA_1ga75be2323690508cf84b10ee70eb17eba"></span><a class="reference internal" href="utils.html#_CPPv46WQ_RET" title="WQ_RET"><span class="n"><span class="pre">WQ_RET</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_end</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv412ota_handle_t" title="ota_handle_t"><span class="n"><span class="pre">ota_handle_t</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv410wq_ota_end12ota_handle_t" title="Link to this definition"></a><br /></dt>
+<dd><p>Finish OTA update and release OTA handle. </p>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>After calling <a class="reference internal" href="#group__OTA_1ga75be2323690508cf84b10ee70eb17eba"><span class="std std-ref">wq_ota_end()</span></a>, the handle is no longer valid and any memory associated with it is freed.</p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>handle</strong> -- Handle obtained from <a class="reference internal" href="#group__OTA_1gac8aa8124674be00464628dab5692ef52"><span class="std std-ref">wq_ota_begin()</span></a>.</p>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><ul class="simple">
+<li><p>WQ_RET_OK: Newly written OTA app image is valid.</p></li>
+<li><p>WQ_RET_*: OTA handle was not found. </p></li>
+</ul>
+</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv413wq_ota_commitb">
+<span id="_CPPv313wq_ota_commitb"></span><span id="_CPPv213wq_ota_commitb"></span><span id="wq_ota_commit__b"></span><span class="target" id="group__OTA_1ga646f2d7bf8c50956c572e12e505a1c44"></span><a class="reference internal" href="utils.html#_CPPv46WQ_RET" title="WQ_RET"><span class="n"><span class="pre">WQ_RET</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_commit</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">reboot</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv413wq_ota_commitb" title="Link to this definition"></a><br /></dt>
+<dd><p>Commit flag which enable OTA image to flash. </p>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>Pleace call this API After calling <a class="reference internal" href="#group__OTA_1ga75be2323690508cf84b10ee70eb17eba"><span class="std std-ref">wq_ota_end()</span></a> finished correctly</p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">参数<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>reboot</strong> -- True will do soft reboot when commit flag finished, otherwise only commit flag to flash.</p>
+</dd>
+<dt class="field-even">返回<span class="colon">:</span></dt>
+<dd class="field-even"><p><ul class="simple">
+<li><p>WQ_RET_OK: Enable ota flag OK.</p></li>
+<li><p>WQ_RET_*: Enable ota flag Failed. </p></li>
+</ul>
+</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv420wq_ota_get_base_addrv">
+<span id="_CPPv320wq_ota_get_base_addrv"></span><span id="_CPPv220wq_ota_get_base_addrv"></span><span id="wq_ota_get_base_addr__void"></span><span class="target" id="group__OTA_1ga9c6abb13671387026e2c6853d7b3d6df"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_get_base_addr</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420wq_ota_get_base_addrv" title="Link to this definition"></a><br /></dt>
+<dd><p>Get OTA partition's flash mapping address. </p>
+<dl class="field-list simple">
+<dt class="field-odd">返回<span class="colon">:</span></dt>
+<dd class="field-odd"><p>uint32_t is flash mapping address. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv421wq_ota_get_space_sizev">
+<span id="_CPPv321wq_ota_get_space_sizev"></span><span id="_CPPv221wq_ota_get_space_sizev"></span><span id="wq_ota_get_space_size__void"></span><span class="target" id="group__OTA_1ga3dd78b00e0f3693f5393aad59d8df4dd"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">wq_ota_get_space_size</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421wq_ota_get_space_sizev" title="Link to this definition"></a><br /></dt>
+<dd><p>Get OTA partition's flash size. </p>
+<dl class="field-list simple">
+<dt class="field-odd">返回<span class="colon">:</span></dt>
+<dd class="field-odd"><p>uint32_t is flash size. </p>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv412image_desc_t">
+<span id="_CPPv312image_desc_t"></span><span id="_CPPv212image_desc_t"></span><span id="image_desc_t"></span><span class="target" id="structimage__desc__t"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_desc_t</span></span></span><a class="headerlink" href="#_CPPv412image_desc_t" title="Link to this definition"></a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;ota.h&gt;</em></div>
+<p>image header description , describe information of compressed image block. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N12image_desc_t10image_sizeE">
+<span id="_CPPv3N12image_desc_t10image_sizeE"></span><span id="_CPPv2N12image_desc_t10image_sizeE"></span><span id="image_desc_t::image_size__uint32_t"></span><span class="target" id="structimage__desc__t_1ab3daad9faa404e799f0f4b33aab67aa5"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_size</span></span></span><a class="headerlink" href="#_CPPv4N12image_desc_t10image_sizeE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N12image_desc_t19image_compress_sizeE">
+<span id="_CPPv3N12image_desc_t19image_compress_sizeE"></span><span id="_CPPv2N12image_desc_t19image_compress_sizeE"></span><span id="image_desc_t::image_compress_size__uint32_t"></span><span class="target" id="structimage__desc__t_1a79925e2e16c89b163b4716dea46e00d0"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_compress_size</span></span></span><a class="headerlink" href="#_CPPv4N12image_desc_t19image_compress_sizeE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N12image_desc_t16image_start_addrE">
+<span id="_CPPv3N12image_desc_t16image_start_addrE"></span><span id="_CPPv2N12image_desc_t16image_start_addrE"></span><span id="image_desc_t::image_start_addr__uint32_t"></span><span class="target" id="structimage__desc__t_1a2b5d9bee421d1d032e4a733dc5a4a0bd"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_start_addr</span></span></span><a class="headerlink" href="#_CPPv4N12image_desc_t16image_start_addrE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N12image_desc_t14image_end_addrE">
+<span id="_CPPv3N12image_desc_t14image_end_addrE"></span><span id="_CPPv2N12image_desc_t14image_end_addrE"></span><span id="image_desc_t::image_end_addr__uint32_t"></span><span class="target" id="structimage__desc__t_1ae93033498193e3e7fcd127056914d6b8"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_end_addr</span></span></span><a class="headerlink" href="#_CPPv4N12image_desc_t14image_end_addrE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv411pack_desc_t">
+<span id="_CPPv311pack_desc_t"></span><span id="_CPPv211pack_desc_t"></span><span id="pack_desc_t"></span><span class="target" id="structpack__desc__t"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">pack_desc_t</span></span></span><a class="headerlink" href="#_CPPv411pack_desc_t" title="Link to this definition"></a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;ota.h&gt;</em></div>
+<p>Description about image. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N11pack_desc_t10magic_wordE">
+<span id="_CPPv3N11pack_desc_t10magic_wordE"></span><span id="_CPPv2N11pack_desc_t10magic_wordE"></span><span id="pack_desc_t::magic_word__uint32_t"></span><span class="target" id="structpack__desc__t_1a894144cf18ebfcdb8d2eb62a79a549a9"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">magic_word</span></span></span><a class="headerlink" href="#_CPPv4N11pack_desc_t10magic_wordE" title="Link to this definition"></a><br /></dt>
+<dd><p>Magic word IMAGE_DESC_MAGIC_WORD </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N11pack_desc_t10fw_versionE">
+<span id="_CPPv3N11pack_desc_t10fw_versionE"></span><span id="_CPPv2N11pack_desc_t10fw_versionE"></span><span id="pack_desc_t::fw_version__uint32_t"></span><span class="target" id="structpack__desc__t_1acdd7d79faa4708e4ae0ac3032a54a185"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">fw_version</span></span></span><a class="headerlink" href="#_CPPv4N11pack_desc_t10fw_versionE" title="Link to this definition"></a><br /></dt>
+<dd><p>Firmware version </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N11pack_desc_t16image_pack_typesE">
+<span id="_CPPv3N11pack_desc_t16image_pack_typesE"></span><span id="_CPPv2N11pack_desc_t16image_pack_typesE"></span><span id="pack_desc_t::image_pack_types__uint32_t"></span><span class="target" id="structpack__desc__t_1afe7ba6e58ed2d76dcc9ee46dde33d600"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_pack_types</span></span></span><a class="headerlink" href="#_CPPv4N11pack_desc_t16image_pack_typesE" title="Link to this definition"></a><br /></dt>
+<dd><p>Firmware package type </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N11pack_desc_t10time_stampE">
+<span id="_CPPv3N11pack_desc_t10time_stampE"></span><span id="_CPPv2N11pack_desc_t10time_stampE"></span><span id="pack_desc_t::time_stamp__uint32_t"></span><span class="target" id="structpack__desc__t_1abbd2e437602f55c3266357bbc8d14682"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">time_stamp</span></span></span><a class="headerlink" href="#_CPPv4N11pack_desc_t10time_stampE" title="Link to this definition"></a><br /></dt>
+<dd><p>package time stamp </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N11pack_desc_t15image_item_descE">
+<span id="_CPPv3N11pack_desc_t15image_item_descE"></span><span id="_CPPv2N11pack_desc_t15image_item_descE"></span><span id="pack_desc_t::image_item_desc__image_descA"></span><span class="target" id="structpack__desc__t_1a963682c294d7993bfff28e1c2be46d9b"></span><a class="reference internal" href="#_CPPv410image_desc" title="image_desc"><span class="n"><span class="pre">image_desc</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">image_item_desc</span></span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><a class="headerlink" href="#_CPPv4N11pack_desc_t15image_item_descE" title="Link to this definition"></a><br /></dt>
+<dd><p>description of Compressed OTA package </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv417secure_tlv_header">
+<span id="_CPPv317secure_tlv_header"></span><span id="_CPPv217secure_tlv_header"></span><span id="secure_tlv_header"></span><span class="target" id="structsecure__tlv__header"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">secure_tlv_header</span></span></span><a class="headerlink" href="#_CPPv417secure_tlv_header" title="Link to this definition"></a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;ota.h&gt;</em></div>
+<p>Description about secure tlv data header. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N17secure_tlv_header7type_idE">
+<span id="_CPPv3N17secure_tlv_header7type_idE"></span><span id="_CPPv2N17secure_tlv_header7type_idE"></span><span id="secure_tlv_header::type_id__uint32_t"></span><span class="target" id="structsecure__tlv__header_1ac4bc54bb5cce5ae79f5c715a21ceda46"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">type_id</span></span></span><a class="headerlink" href="#_CPPv4N17secure_tlv_header7type_idE" title="Link to this definition"></a><br /></dt>
+<dd><p>tlv type </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N17secure_tlv_header7tlv_lenE">
+<span id="_CPPv3N17secure_tlv_header7tlv_lenE"></span><span id="_CPPv2N17secure_tlv_header7tlv_lenE"></span><span id="secure_tlv_header::tlv_len__uint32_t"></span><span class="target" id="structsecure__tlv__header_1a5182dca34139d6974e34fd1ef6be5780"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">tlv_len</span></span></span><a class="headerlink" href="#_CPPv4N17secure_tlv_header7tlv_lenE" title="Link to this definition"></a><br /></dt>
+<dd><p>tlv data len </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N17secure_tlv_header3crcE">
+<span id="_CPPv3N17secure_tlv_header3crcE"></span><span id="_CPPv2N17secure_tlv_header3crcE"></span><span id="secure_tlv_header::crc__uint32_t"></span><span class="target" id="structsecure__tlv__header_1aa0115a47d7acba6e104a1750f7818ed7"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">crc</span></span></span><a class="headerlink" href="#_CPPv4N17secure_tlv_header3crcE" title="Link to this definition"></a><br /></dt>
+<dd><p>tlv data crc </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv426secure_ota_firmware_header">
+<span id="_CPPv326secure_ota_firmware_header"></span><span id="_CPPv226secure_ota_firmware_header"></span><span id="secure_ota_firmware_header"></span><span class="target" id="structsecure__ota__firmware__header"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">secure_ota_firmware_header</span></span></span><a class="headerlink" href="#_CPPv426secure_ota_firmware_header" title="Link to this definition"></a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;ota.h&gt;</em></div>
+<p>Description about secure image header. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N26secure_ota_firmware_header10magic_wordE">
+<span id="_CPPv3N26secure_ota_firmware_header10magic_wordE"></span><span id="_CPPv2N26secure_ota_firmware_header10magic_wordE"></span><span id="secure_ota_firmware_header::magic_word__uint32_t"></span><span class="target" id="structsecure__ota__firmware__header_1acd30a9f30c27bc5f99131e9390aa685a"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">magic_word</span></span></span><a class="headerlink" href="#_CPPv4N26secure_ota_firmware_header10magic_wordE" title="Link to this definition"></a><br /></dt>
+<dd><p>Magic word IMAGE_SECURE_DESC_MAGIC_WORD </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N26secure_ota_firmware_header7versionE">
+<span id="_CPPv3N26secure_ota_firmware_header7versionE"></span><span id="_CPPv2N26secure_ota_firmware_header7versionE"></span><span id="secure_ota_firmware_header::version__uint32_t"></span><span class="target" id="structsecure__ota__firmware__header_1ab0d6b3d71c590d2eb6b5f804b6f754fe"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">version</span></span></span><a class="headerlink" href="#_CPPv4N26secure_ota_firmware_header7versionE" title="Link to this definition"></a><br /></dt>
+<dd><p>IMAGE version </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N26secure_ota_firmware_header12raw_data_lenE">
+<span id="_CPPv3N26secure_ota_firmware_header12raw_data_lenE"></span><span id="_CPPv2N26secure_ota_firmware_header12raw_data_lenE"></span><span id="secure_ota_firmware_header::raw_data_len__uint32_t"></span><span class="target" id="structsecure__ota__firmware__header_1af8d9bea44d45295df86e9eb158272681"></span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">raw_data_len</span></span></span><a class="headerlink" href="#_CPPv4N26secure_ota_firmware_header12raw_data_lenE" title="Link to this definition"></a><br /></dt>
+<dd><p>raw ota image append after secure header </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N26secure_ota_firmware_header9tlv_countE">
+<span id="_CPPv3N26secure_ota_firmware_header9tlv_countE"></span><span id="_CPPv2N26secure_ota_firmware_header9tlv_countE"></span><span id="secure_ota_firmware_header::tlv_count__uint8_t"></span><span class="target" id="structsecure__ota__firmware__header_1a9914754f98c66bcc87da6c4cc8808402"></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">tlv_count</span></span></span><a class="headerlink" href="#_CPPv4N26secure_ota_firmware_header9tlv_countE" title="Link to this definition"></a><br /></dt>
+<dd><p>tlv count </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N26secure_ota_firmware_header8reservedE">
+<span id="_CPPv3N26secure_ota_firmware_header8reservedE"></span><span id="_CPPv2N26secure_ota_firmware_header8reservedE"></span><span id="secure_ota_firmware_header::reserved__uint8_tA"></span><span class="target" id="structsecure__ota__firmware__header_1a9c15621d5d60ce8c5da0a8bf136f92c9"></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reserved</span></span></span><span class="p"><span class="pre">[</span></span><span class="m"><span class="pre">2</span></span><span class="p"><span class="pre">]</span></span><a class="headerlink" href="#_CPPv4N26secure_ota_firmware_header8reservedE" title="Link to this definition"></a><br /></dt>
+<dd><p>reserved byte </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N26secure_ota_firmware_header3hecE">
+<span id="_CPPv3N26secure_ota_firmware_header3hecE"></span><span id="_CPPv2N26secure_ota_firmware_header3hecE"></span><span id="secure_ota_firmware_header::hec__uint8_t"></span><span class="target" id="structsecure__ota__firmware__header_1ab7d61a7853084b53daf9717ddfe34a97"></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">hec</span></span></span><a class="headerlink" href="#_CPPv4N26secure_ota_firmware_header3hecE" title="Link to this definition"></a><br /></dt>
+<dd><p>header check sum </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+    <script type="text/javascript">
+        function init() {
+            WaveDrom.ProcessAll();
+        }
+        window.onload = init;
+    </script>
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="mbedtls.html" class="btn btn-neutral float-left" title="MbedTLS" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="pipeline.html" class="btn btn-neutral float-right" title="Pipeline" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; 版权所有 2026, Chongqing WUQI Microelectronics Co., Ltd. All rights reserved.。</p>
+  </div>
+
+  利用 <a href="https://www.sphinx-doc.org/">Sphinx</a> 构建，使用的 
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">主题</a>
+    由 <a href="https://readthedocs.org">Read the Docs</a> 开发.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  
+
+  <div class="rst-versions" data-toggle="rst-versions" role="note" aria-label="versions">
+    <span class="rst-current-version" data-toggle="rst-current-version">
+      <span class="fa fa-book"> WQCore Docs</span>
+      v: latest
+      <span class="fa fa-caret-down"></span>
+    </span>
+    <div class="rst-other-versions">
+      
+      <dl>
+        <dt>语言</dt>
+        
+           <strong> 
+          <dd><a href="/bbb/latest/zh_CN">zh_CN</a></dd>
+           </strong> 
+        
+      </dl>
+      
+      
+      <dl>
+        <dt>版本</dt>
+        
+           <strong> 
+          <dd><a href="/bbb/latest/zh_CN">latest</a></dd>
+           </strong> 
+        
+      </dl>
+      
+      
+      <dl>
+        <dt>芯片系列</dt>
+        
+           <strong> 
+          <dd><a href="/bbb/latest/zh_CN">bbb</a></dd>
+           </strong> 
+        
+          
+          <dd><a href="/hornet/latest/zh_CN">hornet</a></dd>
+          
+        
+          
+          <dd><a href="/scarab/latest/zh_CN">scarab</a></dd>
+          
+        
+      </dl>
+      
+    </div>
+  </div>
+<script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ad5a5b8e05fd43528ce2265627ef4e41","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

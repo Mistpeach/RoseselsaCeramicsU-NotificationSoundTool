@@ -1,0 +1,60 @@
+enums parsed: user 56, sys 66
+ceramics TONE: tone_num=19 language_num=2 version=1 codec=0 sample_freq=16000 rawlen=288088
+i5 TONE: tone_num=14 language_num=1 version=1 codec=0 sample_freq=16000 rawlen=114732
+ceramics tone KV: setting=0002 event_count=19 tone_lang=2
+i5 tone KV: setting=0001 event_count=16 tone_lang=1
+ceramics event->tone coverage: 19 tone ids, 19 event records
+i5 event->tone coverage: 14 tone ids, 16 event records
+i5 tone 4 is shared by events: 1001, 8055, 8058
+csv headers: ceramics=['文件名', '原文', '对应的事件', '语言'], i5=['文件名', '原文', '对应的事件', '语言']
+csv rows: ceramics=38, i5=14
+CSV tone coverage: ceramics l0/l1 t0..18, i5_zh l0 t0..13 OK
+ceramics l0 t15 non-speech: text='“滴”音效' event='“滴”音效'
+ceramics l0 t16 non-speech: text='“叮咚”音效' event='“叮咚”音效'
+ceramics l0 t18 non-speech: text='按键音' event='按键提示'
+ceramics l1 t15 non-speech: text='“滴”音效' event='“滴”音效'
+ceramics l1 t16 non-speech: text='“叮咚”音效' event='“叮咚”音效'
+ceramics l1 t18 non-speech: text='按键音' event='按键提示'
+i5 speech events: 深度降噪->t0, 抗风降噪->t1, 低电量->t2, 普通模式->t3, 关机->t4, 开机->t5, 蓝牙连接->t6, 游戏模式开->t7, 游戏模式关->t9, 来电/铃声->t10, 通透模式->t12
+
+--- TARGET (ceramics Chinese) mapping plan ---
+t00 ceramics_l0_t00 '开机' event='开机' KV=8035 (EVTSYS_BT_POWER_ON) -> i5 t05 '我来咯主人' [开机] action=replace i5_zh 有相同用户事件的语音提示音
+t01 ceramics_l0_t01 '关机' event='关机' KV=8036 (EVTSYS_BT_POWER_OFF) -> i5 t04 '我睡咯拜拜' [关机] action=replace i5_zh 有相同用户事件的语音提示音
+t02 ceramics_l0_t02 '蓝牙已连接' event='蓝牙连接' KV=8002 (EVTSYS_SLC_CONNECTED) -> i5 t06 '连接成功啦' [蓝牙连接] action=replace i5_zh 有相同用户事件的语音提示音
+t03 ceramics_l0_t03 '蓝牙已断开' event='蓝牙断开' KV=8003 (EVTSYS_SLC_DISCONNECTED) -> KEEP action=keep i5_zh v125 中未找到相同事件
+t04 ceramics_l0_t04 '游戏模式' event='游戏模式开' KV=8056 (EVTSYS_GAME_MODE_ON) -> i5 t07 '游戏模式' [游戏模式开] action=replace i5_zh 有相同用户事件的语音提示音
+t05 ceramics_l0_t05 '音乐模式' event='游戏模式关' KV=8057 (EVTSYS_GAME_MODE_OFF) -> i5 t09 '音乐模式' [游戏模式关] action=replace i5_zh 有相同用户事件的语音提示音
+t06 ceramics_l0_t06 '来电话了' event='来电/铃声' KV=8009 (EVTSYS_RING) -> i5 t10 '主人有人给你打电话' [来电/铃声] action=replace i5_zh 有相同用户事件的语音提示音
+t07 ceramics_l0_t07 '电量低' event='低电量' KV=8017 (EVTSYS_BATTERY_LOW) -> i5 t02 '快没电了' [低电量] action=replace i5_zh 有相同用户事件的语音提示音
+t08 ceramics_l0_t08 '深度降噪' event='深度降噪' KV=8041 (EVTSYS_CUSTOM_1) -> i5 t00 '深度降噪' [深度降噪] action=replace i5_zh 有相同用户事件的语音提示音
+t09 ceramics_l0_t09 '环境音' event='通透模式' KV=8034 (EVTSYS_LISTEN_MODE_TRANSPARENT) -> i5 t12 '环境音' [通透模式] action=replace i5_zh 有相同用户事件的语音提示音
+t10 ceramics_l0_t10 '抗风降噪' event='抗风降噪' KV=8032 (EVTSYS_LISTEN_MODE_NORMAL) -> i5 t01 '抗风降噪' [抗风降噪] action=replace i5_zh 有相同用户事件的语音提示音
+t11 ceramics_l0_t11 '普通模式' event='普通模式' KV=8033 (EVTSYS_LISTEN_MODE_ANC) -> i5 t03 '降噪关' [普通模式] action=replace i5_zh 有相同用户事件的语音提示音
+t12 ceramics_l0_t12 'HIFI模式' event='HIFI模式' KV=8042 (EVTSYS_CUSTOM_2) -> KEEP action=keep i5_zh v125 中未找到相同事件
+t13 ceramics_l0_t13 '流行模式' event='流行模式' KV=8043 (EVTSYS_CUSTOM_3) -> KEEP action=keep i5_zh v125 中未找到相同事件
+t14 ceramics_l0_t14 '摇滚模式' event='摇滚模式' KV=8044 (EVTSYS_CUSTOM_4) -> KEEP action=keep i5_zh v125 中未找到相同事件
+t15 ceramics_l0_t15 '“滴”音效' event='“滴”音效' KV=8045 (EVTSYS_CUSTOM_5) -> KEEP action=keep-non-speech 非语音提示音，按用户要求不修改
+t16 ceramics_l0_t16 '“叮咚”音效' event='“叮咚”音效' KV=8046 (EVTSYS_CUSTOM_6) -> KEEP action=keep-non-speech 非语音提示音，按用户要求不修改
+t17 ceramics_l0_t17 '已达到最大音量' event='已达到最大音量' KV=8019 (EVTSYS_VOLUME_MAX) -> KEEP action=keep i5_zh v125 中未找到相同事件
+t18 ceramics_l0_t18 '按键音' event='按键提示' KV=8038 (EVTSYS_BUTTON_PRESS) -> KEEP action=keep-non-speech 非语音提示音，按用户要求不修改
+
+--- I5 ZH tone usage ---
+t00 i5_zh_l0_t00 '深度降噪' event='深度降噪' lang='中文' KV=8033 (EVTSYS_LISTEN_MODE_ANC) used=True
+t01 i5_zh_l0_t01 '抗风降噪' event='抗风降噪' lang='中文' KV=8032 (EVTSYS_LISTEN_MODE_NORMAL) used=True
+t02 i5_zh_l0_t02 '快没电了' event='低电量' lang='中文' KV=8017 (EVTSYS_BATTERY_LOW) used=True
+t03 i5_zh_l0_t03 '降噪关' event='普通模式' lang='中文' KV=1041 (EVTUSR_CUSTOM_2) used=True
+t04 i5_zh_l0_t04 '我睡咯拜拜' event='关机' lang='中文' KV=1001;8055;8058 (EVTUSR_POWER_OFF;EVTSYS_AUTO_POWER_OFF;EVTSYS_BAT_LOW_POWER_OFF) used=True
+t05 i5_zh_l0_t05 '我来咯主人' event='开机' lang='中文' KV=1000 (EVTUSR_POWER_ON) used=True
+t06 i5_zh_l0_t06 '连接成功啦' event='蓝牙连接' lang='中文' KV=8002 (EVTSYS_SLC_CONNECTED) used=True
+t07 i5_zh_l0_t07 '游戏模式' event='游戏模式开' lang='中文' KV=8056 (EVTSYS_GAME_MODE_ON) used=True
+t08 i5_zh_l0_t08 '按键音' event='按键音' lang='-' KV=8038 (EVTSYS_BUTTON_PRESS) used=False
+t09 i5_zh_l0_t09 '音乐模式' event='游戏模式关' lang='中文' KV=8057 (EVTSYS_GAME_MODE_OFF) used=True
+t10 i5_zh_l0_t10 '主人有人给你打电话' event='来电/铃声' lang='中文' KV=8009 (EVTSYS_RING) used=True
+t11 i5_zh_l0_t11 '“咚”音效' event='“咚”音效' lang='-' KV=1045 (EVTUSR_CUSTOM_6) used=False
+t12 i5_zh_l0_t12 '环境音' event='通透模式' lang='中文' KV=8034 (EVTSYS_LISTEN_MODE_TRANSPARENT) used=True
+t13 i5_zh_l0_t13 '“嘀嘀嘀”音效' event='“嘀嘀嘀”音效' lang='-' KV=1043 (EVTUSR_CUSTOM_4) used=False
+
+--- cross-check summary ---
+replacements: 11 -> [{'target_tone': 0, 'source_tone': 5}, {'target_tone': 1, 'source_tone': 4}, {'target_tone': 2, 'source_tone': 6}, {'target_tone': 4, 'source_tone': 7}, {'target_tone': 5, 'source_tone': 9}, {'target_tone': 6, 'source_tone': 10}, {'target_tone': 7, 'source_tone': 2}, {'target_tone': 8, 'source_tone': 0}, {'target_tone': 9, 'source_tone': 12}, {'target_tone': 10, 'source_tone': 1}, {'target_tone': 11, 'source_tone': 3}]
+kept Chinese total: 8 (speech 5, non-speech 3)
+i5 tones used: [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 12]; unused: [8, 11, 13]

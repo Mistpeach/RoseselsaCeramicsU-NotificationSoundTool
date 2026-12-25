@@ -1,0 +1,148 @@
+{
+  "tone_num": 14,
+  "lang_num": 1,
+  "sample_freq": 16000,
+  "codec": 0,
+  "clips": [
+    {
+      "tone": 0,
+      "lang": 0,
+      "offset": 30984,
+      "len": 11058,
+      "sample": 23247,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t00.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 1,
+      "lang": 0,
+      "offset": 53844,
+      "len": 15162,
+      "sample": 31887,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t01.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 2,
+      "lang": 0,
+      "offset": 23344,
+      "len": 7638,
+      "sample": 16060,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t02.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 3,
+      "lang": 0,
+      "offset": 42044,
+      "len": 11799,
+      "sample": 24846,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t03.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 4,
+      "lang": 0,
+      "offset": 7668,
+      "len": 8151,
+      "sample": 17152,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t04.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 5,
+      "lang": 0,
+      "offset": 256,
+      "len": 7410,
+      "sample": 15532,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t05.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 6,
+      "lang": 0,
+      "offset": 15820,
+      "len": 7524,
+      "sample": 15772,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t06.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 7,
+      "lang": 0,
+      "offset": 69008,
+      "len": 7467,
+      "sample": 15722,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t07.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 8,
+      "lang": 0,
+      "offset": 111364,
+      "len": 912,
+      "sample": 1923,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t08.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 9,
+      "lang": 0,
+      "offset": 76476,
+      "len": 7980,
+      "sample": 16849,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t09.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 10,
+      "lang": 0,
+      "offset": 84456,
+      "len": 10431,
+      "sample": 21997,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t10.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 11,
+      "lang": 0,
+      "offset": 107260,
+      "len": 4104,
+      "sample": 8745,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t11.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 12,
+      "lang": 0,
+      "offset": 94888,
+      "len": 12369,
+      "sample": 26032,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t12.wav",
+      "stderr": ""
+    },
+    {
+      "tone": 13,
+      "lang": 0,
+      "offset": 112276,
+      "len": 6441,
+      "sample": 13560,
+      "vol": 255,
+      "wav": "D:\\\u4e71\u4e03\u516b\u7cdf\\CeramicsU-Notification-sound\\research\\wqtool\\tones\\i5_en\\wav\\i5_en_l0_t13.wav",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[22:57:23] RoseLink 安装位置：C:\Program Files\Roseselsa\Roselink\Roselink.exe
+[22:57:23] RoseLink 文件版本：3.8.8+5539
+[22:57:23] 缓存的 App 信息版本：3.8.8 (build 5539)
+[22:57:23] RoseLink 进程：未运行
+[22:57:23] 用户配置：C:\Users\YumFish\AppData\Roaming\cn.ikaile.ruoshui.client\RoseLink\shared_preferences.json (存在)
+[22:57:23] CERAMICS-U 设备记录：地址 88:0E:85:F0:5D:FF，协议 rs-common-v2，SPP=true，BLE OTA=7033/2001，otaUuid=00007034-0000-1000-8000-00805f9b34fb
+[22:57:26] 固件包：D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83_i5zh_mod\ceramics_u_v83_i5zh_mod.bin.txt（原始 2217826 字节，hex 2217826 字节，解码 1108913 字节）
+[22:57:26] RoseLink 安装位置：C:\Program Files\Roseselsa\Roselink\Roselink.exe
+[22:57:26] RoseLink 文件版本：3.8.8+5539
+[22:57:26] 缓存的 App 信息版本：3.8.8 (build 5539)
+[22:57:26] RoseLink 进程：未运行
+[22:57:26] 用户配置：C:\Users\YumFish\AppData\Roaming\cn.ikaile.ruoshui.client\RoseLink\shared_preferences.json (存在)
+[22:57:26] CERAMICS-U 设备记录：地址 88:0E:85:F0:5D:FF，协议 rs-common-v2，SPP=true，BLE OTA=7033/2001，otaUuid=00007034-0000-1000-8000-00805f9b34fb
+[22:57:31] 正在把测试 CA 加入当前用户根证书存储……
+[22:57:47] 当前用户根证书安装成功。
+[22:57:47] 正在把测试 CA 加入本机根证书存储（如出现 Windows 安全警告请点“是”）……
+[22:57:47] 本机根证书安装成功。
+[22:57:47] 测试证书指纹：C5E891D751CDF620FC1A5E21D75B288AAFAEA377；当前用户=True，本机=True
+[22:57:54] 固件包：D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83_i5zh_mod\ceramics_u_v83_i5zh_mod.bin.txt（原始 2217826 字节，hex 2217826 字节，解码 1108913 字节）
+[22:57:54] 本地 HTTPS 监听：('127.0.0.1', 443)
+[22:57:54] 本地 HTTPS 监听：('::1', 443, 0, 0)
+[22:57:54] 本地 HTTPS 服务器已就绪。
+[22:57:54] hosts 劫持已开启（api-internal.rosetechnic.com -> 本机）。
+[22:57:54] 劫持已开启。请关闭并重新启动 RoseLink；确认固件页出现临时版本 84 后再由你决定是否升级。
+[22:57:54] 升级完成后，请回来点击“关闭劫持”，并视需要点击“卸载证书”。
+[22:58:00] REQ method=GET path=/health body_len=0 ua=Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133
+[22:58:00] http "GET /health HTTP/1.1" 200 -
+[22:58:00] REQ method=POST path=/app/ota/v2/get-by-key-id-and-tag body_len=74 ua=Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133
+[22:58:00] http "POST /app/ota/v2/get-by-key-id-and-tag HTTP/1.1" 200 -
+[22:58:00] INTERCEPT metadata version=84 lang=zh package=package.normalized.txt
+[22:58:00] REQ method=GET path=/ota/package.bin.txt body_len=0 ua=Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133
+[22:58:00] http "GET /ota/package.bin.txt HTTP/1.1" 200 -
+[22:58:00] INTERCEPT package bytes=2217826 path=/ota/package.bin.txt
+[22:58:14] 劫持已关闭：本地服务器已停止，hosts 已恢复。
+[22:58:18] 正在从 当前用户 根证书存储移除测试 CA……
+[22:59:35] 正在从 本机 根证书存储移除测试 CA……
+[22:59:35] 证书卸载结果：当前用户=False，本机=False
+[22:59:36] RoseLink 安装位置：C:\Program Files\Roseselsa\Roselink\Roselink.exe
+[22:59:36] RoseLink 文件版本：3.8.8+5539
+[22:59:36] 缓存的 App 信息版本：3.8.8 (build 5539)
+[22:59:36] RoseLink 进程：未运行
+[22:59:36] 用户配置：C:\Users\YumFish\AppData\Roaming\cn.ikaile.ruoshui.client\RoseLink\shared_preferences.json (存在)
+[22:59:36] CERAMICS-U 设备记录：地址 88:0E:85:F0:5D:FF，协议 rs-common-v2，SPP=true，BLE OTA=7033/2001，otaUuid=00007034-0000-1000-8000-00805f9b34fb
+[22:59:38] 固件包：D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83_i5zh_mod\ceramics_u_v83_i5zh_mod.bin.txt（原始 2217826 字节，hex 2217826 字节，解码 1108913 字节）
+[23:01:35] RoseLink 安装位置：C:\Program Files\Roseselsa\Roselink\Roselink.exe
+[23:01:35] RoseLink 文件版本：3.8.8+5539
+[23:01:35] 缓存的 App 信息版本：3.8.8 (build 5539)
+[23:01:35] RoseLink 进程：未运行
+[23:01:35] 用户配置：C:\Users\YumFish\AppData\Roaming\cn.ikaile.ruoshui.client\RoseLink\shared_preferences.json (存在)
+[23:01:35] CERAMICS-U 设备记录：地址 88:0E:85:F0:5D:FF，协议 rs-common-v2，SPP=true，BLE OTA=7033/2001，otaUuid=00007034-0000-1000-8000-00805f9b34fb
+[23:01:37] 固件包：D:\乱七八糟\CeramicsU-Notification-sound\tool\dist\firmware\ceramics_u_v83_i5zh_mod.bin.txt（原始 2217826 字节，hex 2217826 字节，解码 1108913 字节）
+[23:01:42] 正在把测试 CA 加入当前用户根证书存储……
+[23:01:47] 当前用户根证书安装成功。
+[23:01:47] 正在把测试 CA 加入本机根证书存储（如出现 Windows 安全警告请点“是”）……
+[23:01:47] 本机根证书安装成功。
+[23:01:47] 测试证书指纹：C5E891D751CDF620FC1A5E21D75B288AAFAEA377；当前用户=True，本机=True
+[23:01:56] 固件包：D:\乱七八糟\CeramicsU-Notification-sound\tool\dist\firmware\ceramics_u_v83_i5zh_mod.bin.txt（原始 2217826 字节，hex 2217826 字节，解码 1108913 字节）
+[23:01:56] 本地 HTTPS 监听：('127.0.0.1', 443)
+[23:01:56] 本地 HTTPS 监听：('::1', 443, 0, 0)
+[23:01:56] 本地 HTTPS 服务器已就绪。
+[23:01:56] hosts 劫持已开启（api-internal.rosetechnic.com -> 本机）。
+[23:01:56] 劫持已开启。请关闭并重新启动 RoseLink；确认固件页出现临时版本 84 后再由你决定是否升级。
+[23:01:56] 升级完成后，请回来点击“关闭劫持”，并视需要点击“卸载证书”。
+[23:02:03] REQ method=GET path=/health body_len=0 ua=Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133
+[23:02:03] http "GET /health HTTP/1.1" 200 -
+[23:02:03] REQ method=POST path=/app/ota/v2/get-by-key-id-and-tag body_len=74 ua=Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133
+[23:02:03] http "POST /app/ota/v2/get-by-key-id-and-tag HTTP/1.1" 200 -
+[23:02:03] INTERCEPT metadata version=84 lang=zh package=package.normalized.txt
+[23:02:09] 劫持已关闭：本地服务器已停止，hosts 已恢复。
+[23:02:14] 正在从 当前用户 根证书存储移除测试 CA……
+[23:02:18] 正在从 本机 根证书存储移除测试 CA……
+[23:02:18] 证书卸载结果：当前用户=False，本机=False

@@ -1,0 +1,281 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Chip Name="WQ7036">
+  <PinConfig Rows="14" Column="18">
+    <PinList Location="ROW-A" Count="18">
+      <Pins>
+        <Pin Name="GND" Type="GND" Index="A1"  />
+        <Pin Name="MIC_N2" Type="MIC" Index="A2" />
+        <Pin Name="MIC_P2" Type="MIC" Index="A3" />
+        <Pin Name="MIC_N1" Type="MIC" Index="A4" />
+        <Pin Name="MIC_P1" Type="MIC" Index="A5" />
+        <Pin Name="VDD12_AUXADC" Type="NONEGPIO" Index="A6"  />
+        <Pin Name="MIC_BIAS_1" Type="MICBIAS" Index="A7" />
+        <Pin Name="VDD08_FB" Type="NONEGPIO" Index="A8" />
+        <Pin Name="ADC4/GPIO109" Type="ADC" Index="A9" GpioIndex="109" />
+        <Pin Name="ADC5/GPIO110" Type="ADC" Index="A10" GpioIndex="110" />
+        <Pin Name="GPIO48" Type="GPIO" Index="A11" GpioIndex="48"/>
+        <Pin Name="GPIO47" Type="GPIO" Index="A12" GpioIndex="47"/>
+        <Pin Name="GPIO44" Type="GPIO" Index="A13" GpioIndex="44"/>
+        <Pin Name="GPIO36" Type="GPIO" Index="A14" GpioIndex="36"/>
+        <Pin Name="VDD33_18_IO_TOP" Type="NONEGPIO" Index="A15" />
+        <Pin Name="GPIO02" Type="GPIO" Index="A16"  GpioIndex="2"/>
+        <Pin Name="GPIO00" Type="GPIO" Index="A17" GpioIndex="0"/>
+        <Pin Name="GND" Type="GND" Index="A18" />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-B" Count="18">
+      <Pins>
+        <Pin Name="GND" Type="GND" Index="B1"  />
+        <Pin Name="GND" Type="GND" Index="B2" />
+        <Pin Name="MIC_N0" Type="MIC" Index="B3" />
+        <Pin Name="MIC_P0" Type="MIC" Index="B4" />
+        <Pin Name="MIC_BIAS_0" Type="MICBIAS" Index="B5"  />
+        <Pin Name="MIC_BIAS_2" Type="MICBIAS" Index="B6" />
+        <Pin Name="ADC2/GPIO107" Type="ADC" Index="B7" GpioIndex="107"/>
+        <Pin Name="ADC3/GPIO108" Type="ADC" Index="B8" GpioIndex="108"/>
+        <Pin Name="VDD06_1" Type="NONEGPIO" Index="B9"  />
+        <Pin Name="GPIO50" Type="GPIO" Index="B10" GpioIndex="50"/>
+        <Pin Name="GPIO49" Type="GPIO" Index="B11" GpioIndex="49"/>
+        <Pin Name="GPIO46" Type="GPIO" Index="B12" GpioIndex="46"/>
+        <Pin Name="GPIO45" Type="GPIO" Index="B13" GpioIndex="45"/>
+        <Pin Name="GPIO39" Type="GPIO" Index="B14" GpioIndex="39"/>
+        <Pin Name="GPIO03" Type="GPIO" Index="B15" GpioIndex="3"/>
+        <Pin Name="GPIO04" Type="GPIO" Index="B16" GpioIndex="4"/>
+        <Pin Name="GND" Type="GND" Index="B17" />
+        <Pin Name="VDD18_FLASH" Type="NONEGPIO" Index="B18" />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-C" Count="4">
+      <Pins>
+        <Pin Name="SPK_RP" Type="SPK" Index="C1"  />
+        <Pin Name="SPK_RN" Type="SPK" Index="C2"  />
+        <Pin Name="GPIO01" Type="GPIO" Index="C17" GpioIndex="1" />
+        <Pin Name="VDD19_FB" Type="NONEGPIO" Index="C18"  />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-D" Count="4">
+      <Pins>
+        <Pin Name="VDD19_AUDIO_BIAS" Type="NONEGPIO" Index="D1" />
+        <Pin Name="SPK_LN" Type="SPK" Index="D2"  />
+        <Pin Name="GPIO05" Type="GPIO" Index="D17"  GpioIndex="5"/>
+        <Pin Name="VDD18_AUX" Type="NONEGPIO" Index="D18"  />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-E" Count="11">
+      <Pins>
+        <Pin Name="ADC0/GPIO105" Type="MICOR" Index="E4" GpioIndex="105"/>
+        <Pin Name="ADC1/GPIO106" Type="MICOR" Index="E5"  GpioIndex="106"/>
+        <Pin Name="GND" Type="GND" Index="E6" />
+        <Pin Name="GPIO54" Type="GPIO" Index="E7" GpioIndex="54"/>
+        <Pin Name="GPIO53" Type="GPIO" Index="E8" GpioIndex="53"/>
+        <Pin Name="GPIO52" Type="GPIO" Index="E9"  GpioIndex="52"/>
+        <Pin Name="GPIO51" Type="GPIO" Index="E10" GpioIndex="51"/>
+        <Pin Name="GND" Type="GND" Index="E11" />
+        <Pin Name="GPIO41" Type="GPIO" Index="E12" GpioIndex="41"/>
+        <Pin Name="GPIO32" Type="GPIO" Index="E13" GpioIndex="32"/>
+        <Pin Name="GPIO40" Type="GPIO" Index="E14" GpioIndex="40"/>
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-F" Count="4">
+      <Pins>
+        <Pin Name="VDD33_SPK" Type="NONEGPIO" Index="F1" />
+        <Pin Name="SPK_LP" Type="SPK" Index="F2"  />
+        <Pin Name="GND" Type="GND" Index="F17"  />
+        <Pin Name="DCDC19_LX" Type="NONEGPIO" Index="F18"  />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-G" Count="11">
+      <Pins>
+        <Pin Name="GPIO58" Type="GPIO" Index="G4" GpioIndex="58"/>
+        <Pin Name="GND" Type="GND" Index="G5"  />
+        <Pin Name="GND" Type="GND" Index="G6" />
+        <Pin Name="GND" Type="GND" Index="G7" />
+        <Pin Name="GND" Type="GND" Index="G8" />
+        <Pin Name="GND" Type="GND" Index="G9"  />
+        <Pin Name="GND" Type="GND" Index="G10" />
+        <Pin Name="GND" Type="GND" Index="G11" />
+        <Pin Name="GND" Type="GND" Index="G12" />
+        <Pin Name="GPIO34" Type="GPIO" Index="G13" GpioIndex="34"/>
+        <Pin Name="GPIO35" Type="GPIO" Index="G14" GpioIndex="35"/>
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-H" Count="4">
+      <Pins>
+        <Pin Name="GND" Type="GND" Index="H1" />
+        <Pin Name="GND" Type="GND" Index="H2"  />
+        <Pin Name="GND" Type="GND" Index="H17"  />
+        <Pin Name="DCDC08_LX" Type="NONEGPIO" Index="H18"  />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-J" Count="11">
+      <Pins>
+        <Pin Name="GPIO57" Type="GPIO" Index="J4" GpioIndex="57"/>
+        <Pin Name="GPIO59" Type="GPIO" Index="J5"  GpioIndex="59"/>
+        <Pin Name="GND" Type="GND" Index="J6" />
+        <Pin Name="GPIO60" Type="GPIO" Index="J7" GpioIndex="60"/>
+        <Pin Name="GPIO61" Type="GPIO" Index="J8" GpioIndex="61"/>
+        <Pin Name="GPIO62" Type="GPIO" Index="J9" GpioIndex="62" />
+        <Pin Name="GPIO38" Type="GPIO" Index="J10" GpioIndex="38"/>
+        <Pin Name="GND" Type="GND" Index="J11" />
+        <Pin Name="GPIO37" Type="GPIO" Index="J12" GpioIndex="37"/>
+        <Pin Name="GPIO33" Type="GPIO" Index="J13" GpioIndex="33"/>
+        <Pin Name="VDD08_MEM" Type="NONEGPIO" Index="J14" />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-K" Count="4">
+      <Pins>
+        <Pin Name="RF_GND" Type="GND" Index="K1" />
+        <Pin Name="RF_GND" Type="GND" Index="K2"  />
+        <Pin Name="GND" Type="GND" Index="K17"  />
+        <Pin Name="VDD12_FB" Type="NONEGPIO" Index="K18"  />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-L" Count="4">
+      <Pins>
+        <Pin Name="RF_LNA_PA" Type="RF" Index="L1" />
+        <Pin Name="RF_GND" Type="GND" Index="L2"  />
+        <Pin Name="GND" Type="GND" Index="L17"  />
+        <Pin Name="DCDC12_LX" Type="NONEGPIO" Index="L18"  />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-M" Count="18">
+      <Pins>
+        <Pin Name="VDD12_PA" Type="NONEGPIO" Index="M1"  />
+        <Pin Name="RF_GND" Type="GND" Index="M2" />
+        <Pin Name="RF_GND" Type="GND" Index="M3" />
+        <Pin Name="RF_GND" Type="GND" Index="M4" />
+        <Pin Name="TK2/GPI99" Type="GPIO" Index="M5" GpioIndex="99"/>
+        <Pin Name="TK4" Type="GPIO" Index="M6" GpioIndex="97"/>
+        <Pin Name="VDD25_TK" Type="NONEGPIO" Index="M7" />
+        <Pin Name="GPIO55" Type="GPIO" Index="M8" GpioIndex="55"/>
+        <Pin Name="GPIO56" Type="GPIO" Index="M9"  GpioIndex="56"/>
+        <Pin Name="AON_01/GPIO94" Type="AON" Index="M10" GpioIndex="94"/>
+        <Pin Name="AON_03/GPIO96" Type="AON" Index="M11" GpioIndex="96"/>
+        <Pin Name="AON_13/GPIO101" Type="AON" Index="M12" GpioIndex="101"/>
+        <Pin Name="AON_14/GPIO102" Type="AON" Index="M13" GpioIndex="102"/>
+        <Pin Name="AON_15/GPIO103" Type="AON" Index="M14" GpioIndex="103"/>
+        <Pin Name="USB08_CORE" Type="NONEGPIO" Index="M15"  />
+        <Pin Name="VDD33_AUX_USB" Type="NONEGPIO" Index="M16" />
+        <Pin Name="VDD42_DC08_DC19_DC12_AUDLDO_CHG" Type="NONEGPIO" Index="M17" />
+        <Pin Name="VDD42_DC08_DC19_DC12_AUDLDO_CHG" Type="NONEGPIO" Index="M18" />
+      </Pins>
+    </PinList>
+    <PinList Location="ROW-N" Count="18">
+      <Pins>
+        <Pin Name="RF_GND" Type="GND" Index="N1"  />
+        <Pin Name="VDD12_BB" Type="NONEGPIO" Index="N2" />
+        <Pin Name="XTAL_OUT" Type="XTAL" Index="N3" />
+        <Pin Name="XTAL_IN" Type="XTAL" Index="N4" />
+        <Pin Name="VDD12_XTAL" Type="NONEGPIO" Index="N5"  />
+        <Pin Name="TK3/GPI100" Type="GPIO" Index="N6" GpioIndex="100"/>
+        <Pin Name="TK5" Type="GPIO" Index="N7" GpioIndex="98"/>
+        <Pin Name="VPP_EFUSE" Type="NONEGPIO" Index="N8" />
+        <Pin Name="VDD06_2" Type="NONEGPIO" Index="N9"  />
+        <Pin Name="AON_00/GPIO93" Type="AON" Index="N10" GpioIndex="93"/>
+        <Pin Name="AON_02/GPIO95" Type="AON" Index="N11" GpioIndex="95"/>
+        <Pin Name="VDD33_18_IO_AON" Type="NONEGPIO" Index="N12" />
+        <Pin Name="VDD18_AON" Type="NONEGPIO" Index="N13" />
+        <Pin Name="VDD33_AON" Type="NONEGPIO" Index="N14" />
+        <Pin Name="VDD50_ADP" Type="NONEGPIO" Index="N15"  />
+        <Pin Name="USB_DM" Type="NONEGPIO" Index="N16" />
+        <Pin Name="USB_DP" Type="NONEGPIO" Index="N17" />
+        <Pin Name="GND" Type="GND" Index="N18" />
+      </Pins>
+    </PinList>
+  </PinConfig>
+  <AONConvert Types="UART0,UART1,LED,SPI,KEY">
+    <AONList>
+      <AON Index="M10" Name="AON_01" GpioIndex="112"></AON>
+      <AON Index="M11" Name="AON_03" GpioIndex="114"></AON>
+      <AON Index="M12" Name="AON_13" GpioIndex="124"></AON>
+      <AON Index="M13" Name="AON_14" GpioIndex="125"></AON>
+      <AON Index="M14" Name="AON_15" GpioIndex="126"></AON>
+      <AON Index="N10" Name="AON_00" GpioIndex="111"></AON>
+      <AON Index="N11" Name="AON_02" GpioIndex="113"></AON>
+    </AONList>
+  </AONConvert>
+  <UserKeyList>
+    <Key name ="KEY_KEY0" src="0" id="0"></Key>
+    <Key name ="KEY_KEY1" src="0" id="1"></Key>
+    <Key name ="KEY_KEY2" src="0" id="2"></Key>
+    <Key name ="KEY_KEY3" src="0" id="3"></Key>
+    <Key name ="KEY_KEY4" src="0" id="4"></Key>
+    <Key name ="KEY_KEY5" src="0" id="5"></Key>
+    <Key name ="KEY_KEY6" src="0" id="6"></Key>
+    <Key name ="KEY_KEY7" src="0" id="7"></Key>
+    <Key name ="KEY_KEY8" src="0" id="8"></Key>
+    <Key name ="KEY_KEY9" src="0" id="9"></Key>
+    <Key name ="KEY_KEY10" src="0" id="10"></Key>
+    <Key name ="TOUCH_KEY0" src="1" id="0"></Key>
+	<Key name ="TOUCH_KEY1" src="1" id="1"></Key>
+	<Key name ="TOUCH_KEY2" src="1" id="2"></Key>
+    <Key name ="external" src="2" id="0"></Key>
+  </UserKeyList>
+  <LedList>
+    <Led name="LED_LED0" id="0"></Led>
+    <Led name="LED_LED1" id="1"></Led>
+    <Led name="LED_LED2" id="2"></Led>
+  </LedList>
+  
+  <MICConfig>
+      <MicItem MicBias="255" MicIndex="255" Name="VOICE_MAIN" ID="0" />
+      <MicItem MicBias="255" MicIndex="255" Name="ANC_FF" ID="1"/>
+      <MicItem MicBias="255" MicIndex="255" Name="ANC_FB" ID="2"/>
+      <MicItem MicBias="255" MicIndex="255" Name="VOICE_SECOND" ID="3"/>
+      <MicItem MicBias="255" MicIndex="255" Name="VOICE_THIRD" ID="4"/>
+      <MicItem MicBias="255" MicIndex="255" Name="VAD" ID="5"/>
+      <MicItem MicBias="255" MicIndex="255" Name="PLAY"  ID="6"/>
+      <MicItem MicBias="255" MicIndex="255" Name="PLAYTONE"  ID="7"/>
+   </MICConfig>
+  
+  <PinInfoList>
+    <PinInfo pull_name="UART0_CTS" id="0"    type="UART0"/>
+    <PinInfo pull_name="UART0_RXD" id="1"    type="UART0"/>
+    <PinInfo pull_name="UART0_RTS" id="2"    type="UART0"/>
+    <PinInfo pull_name="UART0_TXD" id="3"    type="UART0"/>
+    <PinInfo pull_name="UART1_CTS" id="4"    type="UART1"/>
+    <PinInfo pull_name="UART1_RXD" id="5"    type="UART1"/>
+    <PinInfo pull_name="UART1_RTS" id="6"    type="UART1"/>
+    <PinInfo pull_name="UART1_TXD" id="7"    type="UART1"/>
+    <PinInfo pull_name="LED_LED0" id="8"     type="LED"/>
+    <PinInfo pull_name="LED_LED1" id="9"     type="LED"/>
+    <PinInfo pull_name="LED_LED2" id="10"    type="LED"/>
+    <PinInfo pull_name="KEY_KEY0" id="11"    type="KEY" />
+    <PinInfo pull_name="KEY_KEY1" id="12"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY2" id="13"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY3" id="14"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY4" id="15"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY5" id="16"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY6" id="17"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY7" id="18"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY8" id="19"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY9" id="20"   type="KEY"/>
+    <PinInfo pull_name="KEY_KEY10" id="21"   type="KEY"/>
+    <PinInfo pull_name="GPIO_POWER" id="22"   type="GPIO"/>
+    <PinInfo pull_name="GPIO_INCOMING_CALL" id="23"   type="GPIO"/>
+    <PinInfo pull_name="GPIO_OUTCOMING_CALL" id="24"  type="GPIO"/>
+    <PinInfo pull_name="GPIO_ACTIVE_CALL" id="25"   type="GPIO"/>
+    <PinInfo pull_name="GPIO_AUDIO_MUTE" id="26"   type="GPIO"/>
+    <PinInfo pull_name="GPIO_SPI0_CS" id="27"   type="SPI"/>
+    <PinInfo pull_name="GPIO_SPI0_CLK" id="28"   type="SPI"/>
+    <PinInfo pull_name="GPIO_SPI0_MISO" id="29"   type="SPI"/>
+    <PinInfo pull_name="GPIO_SPI0_MOSI" id="30"   type="SPI"/>
+    <PinInfo pull_name="GPI0_SPI1_CS" id="31"   type="SPI"/>
+    <PinInfo pull_name="GPI0_SPI1_CLK" id="32"   type="SPI"/>
+    <PinInfo pull_name="GPI0_SPI1_MISO" id="33"  type="SPI"/>
+    <PinInfo pull_name="GPI0_SPI1_MOSI" id="34"  type="SPI"/>
+    <PinInfo pull_name="TOUCH_KEY0" id="96"  type="KEY"/>
+	<PinInfo pull_name="TOUCH_KEY1" id="97"  type="KEY"/>
+	<PinInfo pull_name="TOUCH_KEY2" id="98"  type="KEY"/>
+    <PinInfo pull_name="INEAR_KEY0" id="112"  type="KEY"/>
+	<PinInfo pull_name="INEAR_KEY1" id="113"  type="KEY"/>
+    <PinInfo pull_name="GPIO_CUSTOMIZE1" id="128"  type="GPIO"/>
+    <PinInfo pull_name="GPIO_CUSTOMIZE2" id="129"  type="GPIO"/>
+    <PinInfo pull_name="GPIO_CUSTOMIZE3" id="130"  type="GPIO"/>
+    <PinInfo pull_name="GPIO_CUSTOMIZE4" id="131"  type="GPIO"/>
+    <PinInfo pull_name="GPIO_CUSTOMIZE5" id="132"  type="GPIO"/>
+    <PinInfo pull_name="GPIO_CUSTOMIZE6" id="133"  type="GPIO"/>
+    <PinInfo pull_name="GPIO_CUSTOMIZE7" id="134"  type="GPIO"/>
+	<PinInfo pull_name="GPIO_CUSTOMIZE8" id="135"  type="GPIO"/>
+  </PinInfoList>
+</Chip>

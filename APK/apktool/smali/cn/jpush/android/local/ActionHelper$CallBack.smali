@@ -1,0 +1,40 @@
+.class public abstract Lcn/jpush/android/local/ActionHelper$CallBack;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcn/jpush/android/local/ActionHelper;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "CallBack"
+.end annotation
+
+
+# static fields
+.field public static final TYPE_ADD_CALLBACK_SUCCESS:Ljava/lang/String; = "add_callback_success"
+
+.field public static final TYPE_REGISTER:Ljava/lang/String; = "register"
+
+.field public static final TYPE_TCP_CONNECTED:Ljava/lang/String; = "tcp_connected"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract onData(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Object;)V
+.end method

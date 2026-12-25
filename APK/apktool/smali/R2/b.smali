@@ -1,0 +1,19 @@
+.class public interface abstract LR2/b;
+.super Ljava/lang/Object;
+.source "ServiceLoadListener.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a()V
+.end method

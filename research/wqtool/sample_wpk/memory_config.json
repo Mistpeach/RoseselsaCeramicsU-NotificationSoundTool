@@ -1,0 +1,89 @@
+{
+    "version": "5.1",
+    "images": [
+        {
+            "id": "0x01",
+            "name": "pbl_core0.bin",
+            "lma": 0,
+            "length": 4096,
+            "start": 33554432,
+            "vma": 33554432,
+            "stack": 33615872,
+            "version": "1.0.0.1"
+        },
+        {
+            "id": "0x10",
+            "name": "sbl_core0.bin",
+            "lma": 4096,
+            "length": 61440,
+            "start": 33656864,
+            "vma": 33656864,
+            "stack": 33746944,
+            "version": "1.0.0.1"
+        },
+        {
+            "id": "0x20",
+            "name": "passthrough_core0.bin",
+            "lma": 909312,
+            "length": 368640,
+            "start": 68018208,
+            "vma": "0",
+            "stack": 33615872,
+            "version": "1.0.0.1"
+        },
+        {
+            "id": "0x30",
+            "name": "CORE1_FW0",
+            "lma": 65536,
+            "length": 507904
+        },
+        {
+            "id": "0x70",
+            "name": "DSP_FW0",
+            "lma": 573440,
+            "length": 335872
+        },
+        {
+            "id": "0x71",
+            "name": "DSP_FW1",
+            "lma": 1277952,
+            "length": 659456
+        },
+        {
+            "id": "0x04",
+            "name": "FOTA",
+            "lma": 1277952,
+            "length": 659456
+        },
+        {
+            "id": "0x05",
+            "name": "TONE",
+            "lma": 1937408,
+            "length": 102400
+        },
+        {
+            "id": "0x06",
+            "name": "ANC_DATA",
+            "lma": 2039808,
+            "length": 8192
+        },
+        {
+            "id": "0x07",
+            "name": "KEY_VALUE",
+            "lma": 2048000,
+            "length": 32768
+        },
+        {
+            "id": "0x02",
+            "name": "OEM_DATA",
+            "lma": 2088960,
+            "length": 4096
+        },
+        {
+            "id": "0x08",
+            "name": "CAL_DATA",
+            "lma": 2093056,
+            "length": 4096
+        }
+    ]
+}

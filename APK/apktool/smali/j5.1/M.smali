@@ -1,0 +1,6 @@
+.class public interface abstract Lj5/M;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-location@@21.2.0"
+
+# interfaces
+.implements Landroid/os/IInterface;

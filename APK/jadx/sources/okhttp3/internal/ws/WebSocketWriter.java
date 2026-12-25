@@ -1,0 +1,170 @@
+package okhttp3.internal.ws;
+
+import com.alibaba.fastjson.asm.Opcodes;
+import java.io.Closeable;
+import java.io.IOException;
+import java.util.Random;
+import kotlin.jvm.internal.k;
+import okio.Buffer;
+import okio.BufferedSink;
+import okio.ByteString;
+
+/* JADX INFO: compiled from: WebSocketWriter.kt */
+/* JADX INFO: loaded from: classes2.dex */
+public final class WebSocketWriter implements Closeable {
+    private final boolean isClient;
+    private final Buffer.UnsafeCursor maskCursor;
+    private final byte[] maskKey;
+    private final Buffer messageBuffer;
+    private MessageDeflater messageDeflater;
+    private final long minimumDeflateSize;
+    private final boolean noContextTakeover;
+    private final boolean perMessageDeflate;
+    private final Random random;
+    private final BufferedSink sink;
+    private final Buffer sinkBuffer;
+    private boolean writerClosed;
+
+    public WebSocketWriter(boolean z8, BufferedSink sink, Random random, boolean z9, boolean z10, long j) {
+        k.e(sink, "sink");
+        k.e(random, "random");
+        this.isClient = z8;
+        this.sink = sink;
+        this.random = random;
+        this.perMessageDeflate = z9;
+        this.noContextTakeover = z10;
+        this.minimumDeflateSize = j;
+        this.messageBuffer = new Buffer();
+        this.sinkBuffer = sink.getBuffer();
+        this.maskKey = z8 ? new byte[4] : null;
+        this.maskCursor = z8 ? new Buffer.UnsafeCursor() : null;
+    }
+
+    private final void writeControlFrame(int i9, ByteString byteString) throws IOException {
+        if (this.writerClosed) {
+            throw new IOException("closed");
+        }
+        int size = byteString.size();
+        if (!(((long) size) <= 125)) {
+            throw new IllegalArgumentException("Payload size must be less than or equal to 125");
+        }
+        this.sinkBuffer.writeByte(i9 | 128);
+        if (this.isClient) {
+            this.sinkBuffer.writeByte(size | 128);
+            Random random = this.random;
+            byte[] bArr = this.maskKey;
+            k.b(bArr);
+            random.nextBytes(bArr);
+            this.sinkBuffer.write(this.maskKey);
+            if (size > 0) {
+                long size2 = this.sinkBuffer.size();
+                this.sinkBuffer.write(byteString);
+                Buffer buffer = this.sinkBuffer;
+                Buffer.UnsafeCursor unsafeCursor = this.maskCursor;
+                k.b(unsafeCursor);
+                buffer.readAndWriteUnsafe(unsafeCursor);
+                this.maskCursor.seek(size2);
+                WebSocketProtocol.INSTANCE.toggleMask(this.maskCursor, this.maskKey);
+                this.maskCursor.close();
+            }
+        } else {
+            this.sinkBuffer.writeByte(size);
+            this.sinkBuffer.write(byteString);
+        }
+        this.sink.flush();
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public void close() throws Throwable {
+        MessageDeflater messageDeflater = this.messageDeflater;
+        if (messageDeflater != null) {
+            messageDeflater.close();
+        }
+    }
+
+    public final Random getRandom() {
+        return this.random;
+    }
+
+    public final BufferedSink getSink() {
+        return this.sink;
+    }
+
+    public final void writeClose(int i9, ByteString byteString) {
+        ByteString byteString2 = ByteString.EMPTY;
+        if (i9 != 0 || byteString != null) {
+            if (i9 != 0) {
+                WebSocketProtocol.INSTANCE.validateCloseCode(i9);
+            }
+            Buffer buffer = new Buffer();
+            buffer.writeShort(i9);
+            if (byteString != null) {
+                buffer.write(byteString);
+            }
+            byteString2 = buffer.readByteString();
+        }
+        try {
+            writeControlFrame(8, byteString2);
+        } finally {
+            this.writerClosed = true;
+        }
+    }
+
+    public final void writeMessageFrame(int i9, ByteString data) throws IOException {
+        k.e(data, "data");
+        if (this.writerClosed) {
+            throw new IOException("closed");
+        }
+        this.messageBuffer.write(data);
+        int i10 = i9 | 128;
+        if (this.perMessageDeflate && data.size() >= this.minimumDeflateSize) {
+            MessageDeflater messageDeflater = this.messageDeflater;
+            if (messageDeflater == null) {
+                messageDeflater = new MessageDeflater(this.noContextTakeover);
+                this.messageDeflater = messageDeflater;
+            }
+            messageDeflater.deflate(this.messageBuffer);
+            i10 = i9 | Opcodes.CHECKCAST;
+        }
+        long size = this.messageBuffer.size();
+        this.sinkBuffer.writeByte(i10);
+        int i11 = this.isClient ? 128 : 0;
+        if (size <= 125) {
+            this.sinkBuffer.writeByte(i11 | ((int) size));
+        } else if (size <= WebSocketProtocol.PAYLOAD_SHORT_MAX) {
+            this.sinkBuffer.writeByte(i11 | 126);
+            this.sinkBuffer.writeShort((int) size);
+        } else {
+            this.sinkBuffer.writeByte(i11 | 127);
+            this.sinkBuffer.writeLong(size);
+        }
+        if (this.isClient) {
+            Random random = this.random;
+            byte[] bArr = this.maskKey;
+            k.b(bArr);
+            random.nextBytes(bArr);
+            this.sinkBuffer.write(this.maskKey);
+            if (size > 0) {
+                Buffer buffer = this.messageBuffer;
+                Buffer.UnsafeCursor unsafeCursor = this.maskCursor;
+                k.b(unsafeCursor);
+                buffer.readAndWriteUnsafe(unsafeCursor);
+                this.maskCursor.seek(0L);
+                WebSocketProtocol.INSTANCE.toggleMask(this.maskCursor, this.maskKey);
+                this.maskCursor.close();
+            }
+        }
+        this.sinkBuffer.write(this.messageBuffer, size);
+        this.sink.emit();
+    }
+
+    public final void writePing(ByteString payload) {
+        k.e(payload, "payload");
+        writeControlFrame(9, payload);
+    }
+
+    public final void writePong(ByteString payload) throws IOException {
+        k.e(payload, "payload");
+        writeControlFrame(10, payload);
+    }
+}

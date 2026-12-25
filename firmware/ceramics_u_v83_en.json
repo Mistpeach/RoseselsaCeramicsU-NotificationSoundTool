@@ -1,0 +1,26 @@
+{
+  "code": "200",
+  "reason": "ok",
+  "data": {
+    "oid": "2127930499561877505",
+    "earType": "24",
+    "earTypeName": "Ceramics Ultra",
+    "keyId": "24",
+    "dongleId": null,
+    "donglePid": null,
+    "tag": 1,
+    "fileId": "2127930321387970561",
+    "version": 83,
+    "versionDescribe": "1. Fix known issues",
+    "encodeData": null,
+    "lang": "en",
+    "otaUrl": "https://gd2-cdn.rosetechnic.com/data/2026-12-02/OTA_BTW25041-ROSE-20261201-release-V0.8.3-f71f3482-8e9a-4fde-bf8c-5770b5c86830.txt?e=1798229360&token=xW4-x9hAIcl3ByVaqk_SB-aMIgvJL9jgmFeB11tI:_a21n5jBzmcDEA0qeOAWZVjUgTA=",
+    "minClientVersion": "4150",
+    "betaFlag": false,
+    "activeFlag": 1,
+    "updateUserId": null,
+    "updateTime": null,
+    "modifyRecords": null,
+    "keyName": null
+  }
+}

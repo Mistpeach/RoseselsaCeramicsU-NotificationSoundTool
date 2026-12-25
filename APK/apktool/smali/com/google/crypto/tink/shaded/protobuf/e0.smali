@@ -1,0 +1,80 @@
+.class public interface abstract Lcom/google/crypto/tink/shaded/protobuf/e0;
+.super Ljava/lang/Object;
+.source "Schema.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;TT;)V"
+        }
+    .end annotation
+.end method
+
+.method public abstract b(Ljava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+.end method
+
+.method public abstract c(Ljava/lang/Object;)Z
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)Z"
+        }
+    .end annotation
+.end method
+
+.method public abstract d(Ljava/lang/Object;[BIILcom/google/crypto/tink/shaded/protobuf/e$a;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;[BII",
+            "Lcom/google/crypto/tink/shaded/protobuf/e$a;",
+            ")V"
+        }
+    .end annotation
+.end method
+
+.method public abstract e(Ljava/lang/Object;Lcom/google/crypto/tink/shaded/protobuf/r0;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;",
+            "Lcom/google/crypto/tink/shaded/protobuf/r0;",
+            ")V"
+        }
+    .end annotation
+.end method
+
+.method public abstract f(Lcom/google/crypto/tink/shaded/protobuf/a;)I
+.end method
+
+.method public abstract g(Ljava/lang/Object;Lcom/google/crypto/tink/shaded/protobuf/j;Lcom/google/crypto/tink/shaded/protobuf/o;)V
+.end method
+
+.method public abstract h(Lcom/google/crypto/tink/shaded/protobuf/w;Lcom/google/crypto/tink/shaded/protobuf/w;)Z
+.end method
+
+.method public abstract i(Lcom/google/crypto/tink/shaded/protobuf/w;)I
+.end method
+
+.method public abstract newInstance()Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+.end method

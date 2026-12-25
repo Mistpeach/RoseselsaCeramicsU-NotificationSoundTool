@@ -1,0 +1,344 @@
+.class final Lcom/vivo/push/h/ab;
+.super Ljava/lang/Object;
+.source "OnNotificationArrivedReceiveTask.java"
+
+# interfaces
+.implements Lcom/vivo/push/h/z$a;
+
+
+# instance fields
+.field final synthetic a:Lcom/vivo/push/h/aa;
+
+
+# direct methods
+.method public constructor <init>(Lcom/vivo/push/h/aa;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/vivo/push/h/ab;->a:Lcom/vivo/push/h/aa;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 5
+
+    .line 1
+    invoke-static {}, Lcom/vivo/push/n;->a()Lcom/vivo/push/n;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Lcom/vivo/push/n;->l()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v0
+
+    .line 9
+    const-wide/16 v2, 0x578
+
+    .line 10
+    .line 11
+    cmp-long v2, v0, v2
+
+    .line 12
+    .line 13
+    if-gez v2, :cond_0
+
+    .line 14
+    .line 15
+    const-wide/16 v2, 0x53c
+
+    .line 16
+    .line 17
+    cmp-long v2, v0, v2
+
+    .line 18
+    .line 19
+    if-eqz v2, :cond_0
+
+    .line 20
+    .line 21
+    const-string/jumbo v2, "\u5f15\u64ce\u7248\u672c\u592a\u4f4e\uff0c\u4e0d\u652f\u6301\u6b63\u5411\u5c55\u793a\u529f\u80fd\uff0cpushEngineSDKVersion\uff1a"
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    invoke-virtual {v2, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    const-string v1, "OnNotificationArrivedTask"
+
+    .line 33
+    .line 34
+    invoke-static {v1, v0}, Lcom/vivo/push/util/w;->b(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+
+    .line 38
+    :cond_0
+    new-instance v0, Ljava/util/HashMap;
+
+    .line 39
+    .line 40
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    .line 41
+    .line 42
+    .line 43
+    const-string v1, "srt"
+
+    .line 44
+    .line 45
+    const-string v2, "1"
+
+    .line 46
+    .line 47
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 48
+    .line 49
+    .line 50
+    iget-object v1, p0, Lcom/vivo/push/h/ab;->a:Lcom/vivo/push/h/aa;
+
+    .line 51
+    .line 52
+    iget-object v1, v1, Lcom/vivo/push/h/aa;->b:Lcom/vivo/push/b/r;
+
+    .line 53
+    .line 54
+    invoke-virtual {v1}, Lcom/vivo/push/b/x;->k()J
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-wide v3
+
+    .line 58
+    invoke-static {v3, v4}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v1
+
+    .line 62
+    const-string v3, "message_id"
+
+    .line 63
+    .line 64
+    invoke-virtual {v0, v3, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-static {}, Lcom/vivo/push/restructure/a;->a()Lcom/vivo/push/restructure/a;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v1
+
+    .line 71
+    invoke-virtual {v1}, Lcom/vivo/push/restructure/a;->e()Lcom/vivo/push/restructure/b/a;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v1
+
+    .line 75
+    invoke-interface {v1}, Lcom/vivo/push/restructure/b/a;->a()Ljava/lang/String;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object v1
+
+    .line 79
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 80
+    .line 81
+    .line 82
+    move-result v3
+
+    .line 83
+    if-nez v3, :cond_1
+
+    .line 84
+    .line 85
+    const-string v3, "app_id"
+
+    .line 86
+    .line 87
+    invoke-virtual {v0, v3, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 88
+    .line 89
+    .line 90
+    :cond_1
+    const-string/jumbo v1, "type"
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 94
+    .line 95
+    .line 96
+    const-string v1, "dtp"
+
+    .line 97
+    .line 98
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 99
+    .line 100
+    .line 101
+    const-wide/16 v1, 0x6
+
+    .line 102
+    .line 103
+    invoke-static {v1, v2, v0}, Lcom/vivo/push/util/h;->a(JLjava/util/HashMap;)Z
+
+    .line 104
+    .line 105
+    .line 106
+    return-void
+.end method
+
+.method public final b()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/util/HashMap;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v1, p0, Lcom/vivo/push/h/ab;->a:Lcom/vivo/push/h/aa;
+
+    .line 7
+    .line 8
+    iget-object v1, v1, Lcom/vivo/push/h/aa;->b:Lcom/vivo/push/b/r;
+
+    .line 9
+    .line 10
+    invoke-virtual {v1}, Lcom/vivo/push/b/x;->k()J
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-wide v1
+
+    .line 14
+    invoke-static {v1, v2}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v1
+
+    .line 18
+    const-string v2, "messageID"
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-static {}, Lcom/vivo/push/restructure/a;->a()Lcom/vivo/push/restructure/a;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v1
+
+    .line 27
+    invoke-virtual {v1}, Lcom/vivo/push/restructure/a;->e()Lcom/vivo/push/restructure/b/a;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v1
+
+    .line 31
+    invoke-interface {v1}, Lcom/vivo/push/restructure/b/a;->a()Ljava/lang/String;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v2
+
+    .line 39
+    if-nez v2, :cond_0
+
+    .line 40
+    .line 41
+    const-string v2, "remoteAppId"
+
+    .line 42
+    .line 43
+    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_0
+    const-wide/16 v1, 0x84a
+
+    .line 47
+    .line 48
+    invoke-static {v1, v2, v0}, Lcom/vivo/push/util/h;->a(JLjava/util/HashMap;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    return-void
+.end method

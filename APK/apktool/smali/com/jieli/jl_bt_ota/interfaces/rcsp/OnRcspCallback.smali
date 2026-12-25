@@ -1,0 +1,54 @@
+.class public abstract Lcom/jieli/jl_bt_ota/interfaces/rcsp/OnRcspCallback;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public onConnectStateChange(Landroid/bluetooth/BluetoothDevice;I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onMandatoryUpgrade(Landroid/bluetooth/BluetoothDevice;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onRcspCommand(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_bt_ota/model/base/CommandBase;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onRcspError(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_bt_ota/model/base/BaseError;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onRcspInit(Landroid/bluetooth/BluetoothDevice;Z)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

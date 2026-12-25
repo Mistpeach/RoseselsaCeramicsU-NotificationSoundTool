@@ -1,0 +1,15 @@
+﻿file,tone,text,event,lang_label,event_ids,event_names,used,used_by_target_tones,disposition
+i5_zh_l0_t00,0,深度降噪,深度降噪,中文,8033,EVTSYS_LISTEN_MODE_ANC,True,8,used: 8
+i5_zh_l0_t01,1,抗风降噪,抗风降噪,中文,8032,EVTSYS_LISTEN_MODE_NORMAL,True,10,used: 10
+i5_zh_l0_t02,2,快没电了,低电量,中文,8017,EVTSYS_BATTERY_LOW,True,7,used: 7
+i5_zh_l0_t03,3,降噪关,普通模式,中文,1041,EVTUSR_CUSTOM_2,True,11,used: 11
+i5_zh_l0_t04,4,我睡咯拜拜,关机,中文,1001;8055;8058,EVTUSR_POWER_OFF;EVTSYS_AUTO_POWER_OFF;EVTSYS_BAT_LOW_POWER_OFF,True,1,used: 1
+i5_zh_l0_t05,5,我来咯主人,开机,中文,1000,EVTUSR_POWER_ON,True,0,used: 0
+i5_zh_l0_t06,6,连接成功啦,蓝牙连接,中文,8002,EVTSYS_SLC_CONNECTED,True,2,used: 2
+i5_zh_l0_t07,7,游戏模式,游戏模式开,中文,8056,EVTSYS_GAME_MODE_ON,True,4,used: 4
+i5_zh_l0_t08,8,按键音,按键音,-,8038,EVTSYS_BUTTON_PRESS,False,,unused
+i5_zh_l0_t09,9,音乐模式,游戏模式关,中文,8057,EVTSYS_GAME_MODE_OFF,True,5,used: 5
+i5_zh_l0_t10,10,主人有人给你打电话,来电/铃声,中文,8009,EVTSYS_RING,True,6,used: 6
+i5_zh_l0_t11,11,“咚”音效,“咚”音效,-,1045,EVTUSR_CUSTOM_6,False,,unused
+i5_zh_l0_t12,12,环境音,通透模式,中文,8034,EVTSYS_LISTEN_MODE_TRANSPARENT,True,9,used: 9
+i5_zh_l0_t13,13,“嘀嘀嘀”音效,“嘀嘀嘀”音效,-,1043,EVTUSR_CUSTOM_4,False,,unused

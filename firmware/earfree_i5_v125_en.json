@@ -1,0 +1,26 @@
+{
+  "code": "200",
+  "reason": "ok",
+  "data": {
+    "oid": "18",
+    "earType": "8",
+    "earTypeName": "EarFeel i5",
+    "keyId": "8",
+    "dongleId": null,
+    "donglePid": null,
+    "tag": 1,
+    "fileId": "1865605264821825538",
+    "version": 125,
+    "versionDescribe": "1. Added support for selecting noise reduction gradients\n2. Added support for transparent gradient selection\n3. Added support for selecting the size of the prompt sound\n4. Added support for finding headphones",
+    "encodeData": "00000008000000020000012500004150",
+    "lang": "en",
+    "otaUrl": "https://gd2-cdn.rosetechnic.com/data/2024-12-08/en-125.bin.txt-363d0e40-726b-4ec2-a512-116575382f83..webp?e=1798229365&token=xW4-x9hAIcl3ByVaqk_SB-aMIgvJL9jgmFeB11tI:acDSEq183Puk-yvwWYw2572qTJ8=",
+    "minClientVersion": "4150",
+    "betaFlag": false,
+    "activeFlag": 1,
+    "updateUserId": null,
+    "updateTime": null,
+    "modifyRecords": null,
+    "keyName": null
+  }
+}

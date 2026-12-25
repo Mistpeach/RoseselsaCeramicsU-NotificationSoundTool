@@ -1,0 +1,70 @@
+.class public final synthetic Lj6/j;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lcom/jieli/jl_bt_ota/tool/callback/BaseCallbackHelper$ICallbackHandler;
+
+
+# instance fields
+.field public final synthetic a:Landroid/bluetooth/BluetoothGatt;
+
+.field public final synthetic b:I
+
+.field public final synthetic c:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/bluetooth/BluetoothGatt;II)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lj6/j;->a:Landroid/bluetooth/BluetoothGatt;
+
+    .line 5
+    .line 6
+    iput p2, p0, Lj6/j;->b:I
+
+    .line 7
+    .line 8
+    iput p3, p0, Lj6/j;->c:I
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onHandle(Ljava/lang/Object;)V
+    .locals 3
+
+    .line 1
+    check-cast p1, Lcom/jieli/jl_bt_ota/interfaces/bt/OnBtBleListener;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lj6/j;->a:Landroid/bluetooth/BluetoothGatt;
+
+    .line 4
+    .line 5
+    iget v1, p0, Lj6/j;->b:I
+
+    .line 6
+    .line 7
+    iget v2, p0, Lj6/j;->c:I
+
+    .line 8
+    .line 9
+    invoke-static {v0, v1, v2, p1}, Lcom/jieli/jl_bt_ota/tool/ble/BtBleCallbackManager;->f(Landroid/bluetooth/BluetoothGatt;IILcom/jieli/jl_bt_ota/interfaces/bt/OnBtBleListener;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method

@@ -1,0 +1,714 @@
+{
+  "checks": [
+    {
+      "name": "original outer magic",
+      "pass": true,
+      "detail": "076e7033"
+    },
+    {
+      "name": "original outer payload length",
+      "pass": true,
+      "detail": "1082159 vs 1082159"
+    },
+    {
+      "name": "original outer CRC",
+      "pass": true,
+      "detail": "0x5e94109c vs 0x5e94109c"
+    },
+    {
+      "name": "original package magic",
+      "pass": true,
+      "detail": "0xabcd6543"
+    },
+    {
+      "name": "original image table CRC",
+      "pass": true,
+      "detail": "0x9772dfc9 vs 0x9772dfc9"
+    },
+    {
+      "name": "original image data CRC",
+      "pass": true,
+      "detail": "0x191c516f vs 0x191c516f"
+    },
+    {
+      "name": "original image data exact",
+      "pass": true,
+      "detail": "1082023 vs 1082023"
+    },
+    {
+      "name": "modified outer magic",
+      "pass": true,
+      "detail": "076e7033"
+    },
+    {
+      "name": "modified outer payload length",
+      "pass": true,
+      "detail": "1108895 vs 1108895"
+    },
+    {
+      "name": "modified outer CRC",
+      "pass": true,
+      "detail": "0xfe1376dc vs 0xfe1376dc"
+    },
+    {
+      "name": "modified package magic",
+      "pass": true,
+      "detail": "0xabcd6543"
+    },
+    {
+      "name": "modified image table CRC",
+      "pass": true,
+      "detail": "0x71107f47 vs 0x71107f47"
+    },
+    {
+      "name": "modified image data CRC",
+      "pass": true,
+      "detail": "0x813e38f1 vs 0x813e38f1"
+    },
+    {
+      "name": "modified image data exact",
+      "pass": true,
+      "detail": "1108759 vs 1108759"
+    },
+    {
+      "name": "package header 16 bytes unchanged",
+      "pass": true,
+      "detail": "magic/fwver/type_id/sign"
+    },
+    {
+      "name": "outer prefix (magic/vid/pid/version) unchanged",
+      "pass": true,
+      "detail": "076e70331001"
+    },
+    {
+      "name": "outer zero field unchanged",
+      "pass": true,
+      "detail": "00 00 00 00"
+    },
+    {
+      "name": "image count unchanged",
+      "pass": true,
+      "detail": "7 vs 7"
+    },
+    {
+      "name": "type_id unchanged",
+      "pass": true,
+      "detail": "0x7f"
+    },
+    {
+      "name": "sign field off",
+      "pass": true,
+      "detail": "0xffffffff"
+    },
+    {
+      "name": "layout/tone indices unique",
+      "pass": true,
+      "detail": "[0],[6]"
+    },
+    {
+      "name": "image entry 1 unchanged",
+      "pass": true,
+      "detail": "[1736, 963, 1, 0] -> [1736, 963, 1, 0]"
+    },
+    {
+      "name": "image entry 2 unchanged",
+      "pass": true,
+      "detail": "[1736, 967, 0, 0] -> [1736, 967, 0, 0]"
+    },
+    {
+      "name": "image entry 3 unchanged",
+      "pass": true,
+      "detail": "[527692, 278293, 65536, 835584] -> [527692, 278293, 65536, 835584]"
+    },
+    {
+      "name": "image entry 4 unchanged",
+      "pass": true,
+      "detail": "[454664, 289115, 835584, 1581056] -> [454664, 289115, 835584, 1581056]"
+    },
+    {
+      "name": "image entry 5 unchanged",
+      "pass": true,
+      "detail": "[444300, 246119, 1581056, 2236416] -> [444300, 246119, 1581056, 2236416]"
+    },
+    {
+      "name": "modified image 0 decompressed size matches table",
+      "pass": true,
+      "detail": "244 vs 244"
+    },
+    {
+      "name": "modified image 1 decompressed size matches table",
+      "pass": true,
+      "detail": "1736 vs 1736"
+    },
+    {
+      "name": "modified image 2 decompressed size matches table",
+      "pass": true,
+      "detail": "1736 vs 1736"
+    },
+    {
+      "name": "modified image 3 decompressed size matches table",
+      "pass": true,
+      "detail": "527692 vs 527692"
+    },
+    {
+      "name": "image 3 ImagePack guard",
+      "pass": true,
+      "detail": "0xa4e49a17"
+    },
+    {
+      "name": "image 3 ImagePack CRC",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "modified image 4 decompressed size matches table",
+      "pass": true,
+      "detail": "454664 vs 454664"
+    },
+    {
+      "name": "image 4 ImagePack guard",
+      "pass": true,
+      "detail": "0xa4e49a17"
+    },
+    {
+      "name": "image 4 ImagePack CRC",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "modified image 5 decompressed size matches table",
+      "pass": true,
+      "detail": "444300 vs 444300"
+    },
+    {
+      "name": "image 5 ImagePack guard",
+      "pass": true,
+      "detail": "0xa4e49a17"
+    },
+    {
+      "name": "image 5 ImagePack CRC",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "modified image 6 decompressed size matches table",
+      "pass": true,
+      "detail": "315600 vs 315600"
+    },
+    {
+      "name": "image 6 ImagePack guard",
+      "pass": true,
+      "detail": "0xa4e49a17"
+    },
+    {
+      "name": "image 6 ImagePack CRC",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "image 1 decompressed bytes unchanged",
+      "pass": true,
+      "detail": "a1c4433c547d1dd2"
+    },
+    {
+      "name": "image 2 decompressed bytes unchanged",
+      "pass": true,
+      "detail": "4c1ae5a8f4c20204"
+    },
+    {
+      "name": "image 3 decompressed bytes unchanged",
+      "pass": true,
+      "detail": "b7fc32b7f2202c5e"
+    },
+    {
+      "name": "image 4 decompressed bytes unchanged",
+      "pass": true,
+      "detail": "f8269d6f00b1e5d7"
+    },
+    {
+      "name": "image 5 decompressed bytes unchanged",
+      "pass": true,
+      "detail": "0bc49f34d9019a91"
+    },
+    {
+      "name": "layout image length 244",
+      "pass": true,
+      "detail": 244
+    },
+    {
+      "name": "layout only TONE used field changed",
+      "pass": true,
+      "detail": "diff offsets [116, 117]"
+    },
+    {
+      "name": "modified TONE image equals build intermediate",
+      "pass": true,
+      "detail": "0b85596656fe1e08"
+    },
+    {
+      "name": "modified layout image equals build intermediate",
+      "pass": true,
+      "detail": "10f14af73ccceb94"
+    },
+    {
+      "name": "modified TONE image guard",
+      "pass": true,
+      "detail": "0xa4e49a17"
+    },
+    {
+      "name": "modified TONE image rawlen",
+      "pass": true,
+      "detail": "315600 vs 315600"
+    },
+    {
+      "name": "modified TONE image CRC",
+      "pass": true,
+      "detail": "0xaed03a64"
+    },
+    {
+      "name": "original TONE image guard",
+      "pass": true,
+      "detail": "0xa4e49a17"
+    },
+    {
+      "name": "original TONE image rawlen",
+      "pass": true,
+      "detail": "288120 vs 288120"
+    },
+    {
+      "name": "original TONE image CRC",
+      "pass": true,
+      "detail": "0x3f823c52"
+    },
+    {
+      "name": "i5 source TONE image guard",
+      "pass": true,
+      "detail": "0xa4e49a17"
+    },
+    {
+      "name": "i5 source TONE image rawlen",
+      "pass": true,
+      "detail": "114764 vs 114764"
+    },
+    {
+      "name": "i5 source TONE image CRC",
+      "pass": true,
+      "detail": "0x51e4dcf2"
+    },
+    {
+      "name": "modified TONE tone_num=19",
+      "pass": true,
+      "detail": 19
+    },
+    {
+      "name": "modified TONE language_num=2",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "modified TONE version=1 codec=0 sample_freq=16000",
+      "pass": true,
+      "detail": "1,0,16000"
+    },
+    {
+      "name": "modified TONE header rfu/target preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "modified TONE item count 38",
+      "pass": true,
+      "detail": 38
+    },
+    {
+      "name": "all TONE items/audio/metadata match expected mapping",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "TONE data region contiguous to end",
+      "pass": true,
+      "detail": "315568 vs 315568"
+    },
+    {
+      "name": "TONE image header rawlen matches body",
+      "pass": true,
+      "detail": "315568 vs 315568"
+    },
+    {
+      "name": "layout TONE used matches body",
+      "pass": true,
+      "detail": "315568 vs 315568"
+    },
+    {
+      "name": "package TONE entry uncompressed length matches image file",
+      "pass": true,
+      "detail": "315600 vs 315600"
+    },
+    {
+      "name": "package TONE entry compressed length matches chunk",
+      "pass": true,
+      "detail": "293180 vs 293180"
+    },
+    {
+      "name": "package layout entry compressed length matches chunk",
+      "pass": true,
+      "detail": "122 vs 122"
+    },
+    {
+      "name": "new payload fits staging free space",
+      "pass": true,
+      "detail": "1108895 <= 1224704, margin 115809"
+    },
+    {
+      "name": "new TONE image fits TONE region",
+      "pass": true,
+      "detail": "315600 <= 409600, margin 94000"
+    },
+    {
+      "name": "hex text decodes to binary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hex text no whitespace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hex text SHA matches manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "binary SHA matches manifest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "original binary SHA matches manifest base_total_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all 38 decoded WAVs match expected source/target content",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "failed_count": 0,
+  "signature_string_scan": {
+    "3": [],
+    "4": [],
+    "5": []
+  },
+  "wav_checks": [
+    {
+      "i": 0,
+      "tone": 0,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "9ba5b1c29cf977784fec4259ff60c0ac555c62dfa950972582ed0c16497e776b",
+      "matches_expected": true
+    },
+    {
+      "i": 1,
+      "tone": 1,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "ccfa389b94455e450cf09716fed00fdd0cceaaede9689cffe83feba7abecff9f",
+      "matches_expected": true
+    },
+    {
+      "i": 2,
+      "tone": 2,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "18e50fbf5e5ba9e222005597aefe1f598c893a36d11b12ae7f338c5277ca12a6",
+      "matches_expected": true
+    },
+    {
+      "i": 3,
+      "tone": 3,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "48e4ccd8e2a55639a093fa11e8dad50c90144b992541ed15eecf7a2fd8b6f74e",
+      "matches_expected": true
+    },
+    {
+      "i": 4,
+      "tone": 4,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "4730a55e206a0210a43b99f0b3d971676d5c5975bfef75325a316a4b1acc2eef",
+      "matches_expected": true
+    },
+    {
+      "i": 5,
+      "tone": 5,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "c1025315d8f8d6426d09a1152ab1b9a66d7a4a2d1e950917e7c22693cac44f94",
+      "matches_expected": true
+    },
+    {
+      "i": 6,
+      "tone": 6,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "3c54da6b982f3ca8c54f066681453e36760658a6b1b0550452c06bc8f69154d5",
+      "matches_expected": true
+    },
+    {
+      "i": 7,
+      "tone": 7,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "88158180538960dc4074bf25eebe008fb36f73c79a7ac188e334945828dc7843",
+      "matches_expected": true
+    },
+    {
+      "i": 8,
+      "tone": 8,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "93e596064415d8e4efca1cc33472209df7faf9ce1620b6e63436d0c94123507f",
+      "matches_expected": true
+    },
+    {
+      "i": 9,
+      "tone": 9,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "81cd2114ed67843e1374d8ac3e9a666b86c7f122307694a356f55b045df4cd0e",
+      "matches_expected": true
+    },
+    {
+      "i": 10,
+      "tone": 10,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "23321b4c718beb38cd41d447958d55bb767a95dc61f1528fe591175ded2cfcaa",
+      "matches_expected": true
+    },
+    {
+      "i": 11,
+      "tone": 11,
+      "lang": 0,
+      "kind": "i5_zh",
+      "wav_sha256": "f73de89b118fb498d40dfab1a23d056c7ee4ebe2dfe977b631eae76c687a6b7e",
+      "matches_expected": true
+    },
+    {
+      "i": 12,
+      "tone": 12,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "87d7cc60591eb67ae0e6856838893e5307df5fdff745f5f7cc34f8bca3d7c400",
+      "matches_expected": true
+    },
+    {
+      "i": 13,
+      "tone": 13,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "eeeaf315b6b6bcda338a0d94e3f65333aef16dc554388a6666c995a0ca05073a",
+      "matches_expected": true
+    },
+    {
+      "i": 14,
+      "tone": 14,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "ec3ce15e3a3e2c50a18682d72374848de5043ae327ecc2f9c4e5faf2a892c1cc",
+      "matches_expected": true
+    },
+    {
+      "i": 15,
+      "tone": 15,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "bf730d018f9e4e047ef9ac1f6e06edbd5b9c929110cca39fae370bd434bd83bf",
+      "matches_expected": true
+    },
+    {
+      "i": 16,
+      "tone": 16,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "425f904bcd718b0ea2785353ba5425cbf69c2964bf6d1de9b50262978e2a2bce",
+      "matches_expected": true
+    },
+    {
+      "i": 17,
+      "tone": 17,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "1ff43d058135fa55a273536a9e17fb90c43e349f4ade4480a771314de3f11f1f",
+      "matches_expected": true
+    },
+    {
+      "i": 18,
+      "tone": 18,
+      "lang": 0,
+      "kind": "ceramics",
+      "wav_sha256": "10727414253f2c4571a58df05ae0ab88f7651890680da37d4c5fefbe69e6dd60",
+      "matches_expected": true
+    },
+    {
+      "i": 19,
+      "tone": 0,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "6447c60a60b5574e3239bc3ea884dd4f33b7dbf00a56c5973f5e3c1eaaec1740",
+      "matches_expected": true
+    },
+    {
+      "i": 20,
+      "tone": 1,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "c6e6c859f3770724afd033154d086a4f836fed5f98f30e07fbd5e8186ccf34c3",
+      "matches_expected": true
+    },
+    {
+      "i": 21,
+      "tone": 2,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "50b4839e5449946ef3dbb4e2e1d2c32bc868d6e2c71effd8d800fd13e8532a37",
+      "matches_expected": true
+    },
+    {
+      "i": 22,
+      "tone": 3,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "f4d025b659f3d5cc27bb33e6e47f8033cefbd95aff25006bd88b5a38f360aa4f",
+      "matches_expected": true
+    },
+    {
+      "i": 23,
+      "tone": 4,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "104060a9d4c993e0616a11e2dc43616f5107e1d85a44ff38c9fba5dc19d80c90",
+      "matches_expected": true
+    },
+    {
+      "i": 24,
+      "tone": 5,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "9afe45026e20f436e94bf8ae7cf85f81a2bb2b8ad5d427b8ddaf0385c587b809",
+      "matches_expected": true
+    },
+    {
+      "i": 25,
+      "tone": 6,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "0290357d3221697d99a555b1331672cd10e04368797ac7fff0d8401497d97f48",
+      "matches_expected": true
+    },
+    {
+      "i": 26,
+      "tone": 7,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "58fc3d4b8de52a3320736a8eefd3f116f53568b0b6773ef420797a4aa4c34853",
+      "matches_expected": true
+    },
+    {
+      "i": 27,
+      "tone": 8,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "10e21e2e12b31892795619cff54c3549b796c1892cc52cffc2f17746856592e7",
+      "matches_expected": true
+    },
+    {
+      "i": 28,
+      "tone": 9,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "f11d9549987d61c910fd20d6df930f89d19afc4c03f14feffa4906ea28aff7c8",
+      "matches_expected": true
+    },
+    {
+      "i": 29,
+      "tone": 10,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "abf94a403ddec236cb13f5e0a45731ff6b73b7acb92ae4d5ac37f25a24b2456a",
+      "matches_expected": true
+    },
+    {
+      "i": 30,
+      "tone": 11,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "fd51890511c579e9005ed67aefa56a8bda5238232b722a09f3ac0e8f63bd4e19",
+      "matches_expected": true
+    },
+    {
+      "i": 31,
+      "tone": 12,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "cc1994b8b1ad921252842844359e444095a5e4f4c3d2eaa770b7161ab0709400",
+      "matches_expected": true
+    },
+    {
+      "i": 32,
+      "tone": 13,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "99a991e46b9bd6d834663f8ea41d21dd65dcfc728e738efe9a126ab00cf7659e",
+      "matches_expected": true
+    },
+    {
+      "i": 33,
+      "tone": 14,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "128259cbeb4f004aeda9ee384daa1f18204d9df6393f7e962ec81f0b114d7417",
+      "matches_expected": true
+    },
+    {
+      "i": 34,
+      "tone": 15,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "bf730d018f9e4e047ef9ac1f6e06edbd5b9c929110cca39fae370bd434bd83bf",
+      "matches_expected": true
+    },
+    {
+      "i": 35,
+      "tone": 16,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "425f904bcd718b0ea2785353ba5425cbf69c2964bf6d1de9b50262978e2a2bce",
+      "matches_expected": true
+    },
+    {
+      "i": 36,
+      "tone": 17,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "a441d47809eba63a4820f30154f196014c0f35aeed7b65e7a297709e31b1d9fb",
+      "matches_expected": true
+    },
+    {
+      "i": 37,
+      "tone": 18,
+      "lang": 1,
+      "kind": "ceramics",
+      "wav_sha256": "10727414253f2c4571a58df05ae0ab88f7651890680da37d4c5fefbe69e6dd60",
+      "matches_expected": true
+    }
+  ],
+  "output_binary_sha256": "438754cd0d958107cf93a08184cb2d754f820c2ba818f15abf61794a97c43d0a",
+  "output_hex_sha256": "3e007cdf5a900ab596675d7fa270c27d19b27b88f1057bc0de395bd8082727a1",
+  "manifest_path": "D:\\乱七八糟\\CeramicsU-Notification-sound\\firmware\\ceramics_u_v83_i5zh_mod\\build_manifest.json"
+}

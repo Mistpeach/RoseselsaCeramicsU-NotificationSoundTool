@@ -1,0 +1,25 @@
+package D7;
+
+import kotlin.coroutines.Continuation;
+
+/* JADX INFO: compiled from: ContinuationImpl.kt */
+/* JADX INFO: loaded from: classes2.dex */
+public final class b implements Continuation<Object> {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final b f1938a = new b();
+
+    @Override // kotlin.coroutines.Continuation
+    public final B7.g getContext() {
+        throw new IllegalStateException("This continuation is already complete");
+    }
+
+    @Override // kotlin.coroutines.Continuation
+    public final void resumeWith(Object obj) {
+        throw new IllegalStateException("This continuation is already complete");
+    }
+
+    public final String toString() {
+        return "This continuation is already complete";
+    }
+}

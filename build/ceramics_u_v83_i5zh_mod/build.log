@@ -1,0 +1,11 @@
+plan replacements: {0: 5, 1: 4, 2: 6, 4: 7, 5: 9, 6: 10, 7: 2, 8: 0, 9: 12, 10: 1, 11: 3}
+new TONE body=315568 image_file=315600 region=0x64000 spare=94000
+layout TONE record type=0x90 start=0x222000 old_used=0x46558 new_used=0x4d0b0 size=0x64000 diff_offsets=[116, 117]
+layout compressed=122; TONE compressed=293180
+layout index=0, tone index=6
+new payload=1108895 total=1108913 staging_size=0x12c000 staging_free=0x12b000 margin=115809
+WROTE D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83_i5zh_mod\ceramics_u_v83_i5zh_mod.bin 1108913
+WROTE D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83_i5zh_mod\ceramics_u_v83_i5zh_mod.bin.txt 2217826
+WROTE D:\乱七八糟\CeramicsU-Notification-sound\firmware\ceramics_u_v83_i5zh_mod\build_manifest.json
+sha256 binary 438754cd0d958107cf93a08184cb2d754f820c2ba818f15abf61794a97c43d0a
+sha256 hex 3e007cdf5a900ab596675d7fa270c27d19b27b88f1057bc0de395bd8082727a1
